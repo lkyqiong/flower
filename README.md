@@ -2,7 +2,7 @@
 
 一个可以独立欣赏花材、用鼠标修剪枝条并自由插花的三维网页。
 
-<video controls width="900" src="https://raw.githubusercontent.com/lkyqiong/flower/main/docs/media/flower.mp4" poster="https://raw.githubusercontent.com/lkyqiong/flower/main/docs/media/cover.jpg"></video>
+https://github.com/user-attachments/assets/cb341681-7ab9-4f7c-8bc3-652682c7c4c4
 
 [播放或下载完整演示视频 · 4分30秒](docs/media/flower.mp4) · [三件作品与五视角展示](experiments/005-free-arrangement/outputs/collection-film-v71/)
 

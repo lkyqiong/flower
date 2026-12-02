@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
   "sourceVersion": "005 V71",
-  "builtAt": "2026-12-02T06:00:52.236Z",
+  "builtAt": "2026-12-02T06:06:34.156Z",
   "allAssetsLocal": true,
   "files": 313,
-  "bytes": 115341595,
+  "bytes": 115342971,
   "media": {
     "file": "docs/media/flower.mp4",
     "bytes": 8150256,
@@ -18,7 +18,7 @@
   "hashes": {
     ".gitattributes": "5a16704cf7443c2d03964d9ac350aa57352e540eb4f4efc3e514a8ffee61d09b",
     ".gitignore": "75324ec8042ad4ee85b6ac0ca5f86750311d910982794720d0e033227380b1ac",
-    "README.md": "b722edd2d80a4fd042f730d6f46305aab80fc1f7e311d60bcdbccec926da1c45",
+    "README.md": "eb174f4dd3055c21f81fb055f346f700721e5088076e92e68d3a1ee974512aa1",
     "RELEASE_NOTES.md": "cfd5759b78efc298c5b1199eb46e243ecaa75f442234d47110092d73c0a50263",
     "THIRD_PARTY_NOTICES.md": "da031df41f656a63e9bd7b1b6b7ed336627eb45dd55af7037368dbf61824b9a6",
     "docs/VALIDATION.json": "140bc78c5f671a3e211de35f90a45eb6e24087265b5a85de4bcc2e080512b3e2",
