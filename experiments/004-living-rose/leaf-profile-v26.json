@@ -1,0 +1,10 @@
+{
+ "version":26,"tag":26,"referenceTint":[0.93,1,0.88],
+ "frontTint":[0.82,1.14,0.74],
+ "backReflectionTintRatio":[1.4892682926829268,1.0512280701754387,1.56],
+ "frontSpecularIntensity":0.24,"backSpecularScale":1.25,
+ "backRoughnessScale":1.3026315789473684,"backRoughnessAdd":0.20,
+ "normalScale":0.78,"roughnessFactor":0.76,"ior":1.46,
+ "transmission":0.15,"variation":0.025,
+ "interpretation":"Upper leaf wax reflection narrowed and reduced. Pigment, transmission, normal map and underside reflection/roughness targets retain V16. Art-directed, not measured."
+}

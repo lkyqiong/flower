@@ -1,0 +1,21 @@
+{
+  "character": "花",
+  "artist": "米芾",
+  "work": "蜀素帖",
+  "date": 1088,
+  "script": "行书",
+  "location": "秋花起绛烟",
+  "museum": "国立故宫博物院，台北",
+  "record": "https://digitalarchive.npm.gov.tw/Collection/Detail/912?dep=P",
+  "sourceImage": "https://theme.npm.edu.tw/selection/att/collection/04001010/17010211.jpg",
+  "description": "从原墨迹数字提取轮廓，插值清理一条界栏，轻微平滑绢纹并矢量化；不使用字体或生成书法。",
+  "crop": [
+    1968,
+    1100,
+    216,
+    250
+  ],
+  "originalSHA256": "385064d4b68ca67e3ff92745796a8a8dd232ecb0fef96a891f84761aae63d4b1",
+  "attribution": "宋米芾蜀素帖 卷。国立故宫博物院，台北。",
+  "outlineComponents": 2
+}

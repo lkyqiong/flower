@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "runtime": "Official Node.js 24.22.1 Windows x64",
+  "allAssetsLocal": true,
+  "materials": 12,
+  "workflows": {
+    "cut": true,
+    "retain": true,
+    "undo": true,
+    "insert": true,
+    "transformTools": true,
+    "remove": true
+  },
+  "works": [
+    {
+      "id": "blue-reverie",
+      "count": 8,
+      "overlaps": 0
+    },
+    {
+      "id": "sunny-pause",
+      "count": 7,
+      "overlaps": 0
+    },
+    {
+      "id": "quiet-company",
+      "count": 5,
+      "overlaps": 0
+    }
+  ],
+  "video": {
+    "duration": 270,
+    "width": 1280,
+    "height": 720
+  },
+  "rangeRequests": true,
+  "failures": [],
+  "errors": [],
+  "external": [],
+  "gpu": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Ti (0x00002D04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1920,
+    "height": 1080
+  },
+  "performance": {
+    "frames": 300,
+    "seconds": 5.000100000000001,
+    "medianMs": 16.69999999999891,
+    "p95Ms": 16.799999999999272,
+    "meanFPS": 59.998800023999515
+  },
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

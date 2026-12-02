@@ -1,0 +1,10 @@
+export const LEAF_NORMAL_POLICY='margin-gaussian-s2.2-r6-cap20-v27';
+const smooth=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x);};
+export function fairLeafEdgeNormals(array,uv,rows=129,cols=33){
+ if(array.length!==rows*cols*3||uv.length!==rows*cols*2)return{changed:0,maxAngle:0};const input=array.slice();let changed=0,maxAngle=0;
+ for(let r=1;r<rows-1;r++)for(let c=0;c<cols;c++){const id=r*cols+c,u=uv[id*2],t=uv[id*2+1],weight=smooth(.40,.91,Math.abs(2*u-1))*smooth(.02,.08,t)*(1-smooth(.92,.99,t));if(!weight)continue;const i=id*3,x=input[i],y=input[i+1],z=input[i+2],len=Math.hypot(x,y,z);if(len<1e-8)continue;let a=0,b=0,d=0;
+  for(let k=-6;k<=6;k++){const rr=Math.max(1,Math.min(rows-2,r+k)),j=(rr*cols+c)*3,w=Math.exp(-.5*(k/2.2)**2),l=Math.hypot(input[j],input[j+1],input[j+2]);if(l>1e-8){a+=input[j]/l*w;b+=input[j+1]/l*w;d+=input[j+2]/l*w;}}
+  const norm=Math.hypot(a,b,d);if(norm<1e-8)continue;a/=norm;b/=norm;d/=norm;const ox=x/len,oy=y/len,oz=z/len,dot=Math.max(-1,Math.min(1,a*ox+b*oy+d*oz)),angle=Math.acos(dot),blend=weight*Math.min(1,(20*Math.PI/180)/Math.max(1e-9,angle));a=ox+(a-ox)*blend;b=oy+(b-oy)*blend;d=oz+(d-oz)*blend;const l=Math.hypot(a,b,d);array[i]=a/l;array[i+1]=b/l;array[i+2]=d/l;changed++;maxAngle=Math.max(maxAngle,Math.acos(Math.max(-1,Math.min(1,(a*ox+b*oy+d*oz)/l))));
+ }return{changed,maxAngle};
+}
+export function applyLeafEdgeSurface(material,source,plantId,textures){if(source.kind!=='leaf'||!source.leafEdgeSmoothing)return material;let seed=plantId*17;for(const c of source.name)seed=(Math.imul(seed,31)+c.charCodeAt(0))|0;const variant=(seed>>>0)%2;material.normalMap=textures.get('leaf27-normal-'+variant);material.roughnessMap=textures.get('leaf27-roughness-'+variant);if(!material.normalMap||!material.roughnessMap)throw Error('叶脉纹理未加载');material.userData.leafEdgeVersion=27;material.userData.leafTextureVariant=variant;material.userData.finishDetailStrength=Math.min(material.userData.finishDetailStrength??.55,.20);return material;}

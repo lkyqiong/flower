@@ -1,0 +1,653 @@
+{
+  "passed": true,
+  "spec": {
+    "species": "Matricaria chamomilla",
+    "heads": 6,
+    "buds": 2,
+    "branches": 4,
+    "rays": [
+      15,
+      14,
+      13,
+      15,
+      12,
+      11
+    ],
+    "intention": "安宁"
+  },
+  "parts": [
+    {
+      "name": "Chamomile main stem",
+      "kind": "stem",
+      "triangles": 2592,
+      "vertices": 1379
+    },
+    {
+      "name": "chamomile-leaf:0 rachis",
+      "kind": "rachis",
+      "triangles": 300,
+      "vertices": 177
+    },
+    {
+      "name": "chamomile-leaf:0",
+      "kind": "leaf",
+      "triangles": 3732,
+      "vertices": 2316
+    },
+    {
+      "name": "chamomile-leaf:1 rachis",
+      "kind": "rachis",
+      "triangles": 300,
+      "vertices": 177
+    },
+    {
+      "name": "chamomile-leaf:1",
+      "kind": "leaf",
+      "triangles": 3612,
+      "vertices": 2240
+    },
+    {
+      "name": "chamomile-leaf:2 rachis",
+      "kind": "rachis",
+      "triangles": 300,
+      "vertices": 177
+    },
+    {
+      "name": "chamomile-leaf:2",
+      "kind": "leaf",
+      "triangles": 3492,
+      "vertices": 2164
+    },
+    {
+      "name": "chamomile-leaf:3 rachis",
+      "kind": "rachis",
+      "triangles": 300,
+      "vertices": 177
+    },
+    {
+      "name": "chamomile-leaf:3",
+      "kind": "leaf",
+      "triangles": 3372,
+      "vertices": 2088
+    },
+    {
+      "name": "chamomile-leaf:4 rachis",
+      "kind": "rachis",
+      "triangles": 300,
+      "vertices": 177
+    },
+    {
+      "name": "chamomile-leaf:4",
+      "kind": "leaf",
+      "triangles": 3732,
+      "vertices": 2316
+    },
+    {
+      "name": "Chamomile lateral 0",
+      "kind": "rachis",
+      "triangles": 888,
+      "vertices": 483
+    },
+    {
+      "name": "chamomile-leaf:5 rachis",
+      "kind": "rachis",
+      "triangles": 300,
+      "vertices": 177
+    },
+    {
+      "name": "chamomile-leaf:5",
+      "kind": "leaf",
+      "triangles": 3792,
+      "vertices": 2354
+    },
+    {
+      "name": "Chamomile lateral 1",
+      "kind": "rachis",
+      "triangles": 888,
+      "vertices": 483
+    },
+    {
+      "name": "chamomile-leaf:6 rachis",
+      "kind": "rachis",
+      "triangles": 300,
+      "vertices": 177
+    },
+    {
+      "name": "chamomile-leaf:6",
+      "kind": "leaf",
+      "triangles": 3672,
+      "vertices": 2278
+    },
+    {
+      "name": "Chamomile lateral 2",
+      "kind": "rachis",
+      "triangles": 888,
+      "vertices": 483
+    },
+    {
+      "name": "chamomile-leaf:7 rachis",
+      "kind": "rachis",
+      "triangles": 300,
+      "vertices": 177
+    },
+    {
+      "name": "chamomile-leaf:7",
+      "kind": "leaf",
+      "triangles": 3912,
+      "vertices": 2430
+    },
+    {
+      "name": "Chamomile lateral 3",
+      "kind": "rachis",
+      "triangles": 888,
+      "vertices": 483
+    },
+    {
+      "name": "chamomile-leaf:8 rachis",
+      "kind": "rachis",
+      "triangles": 300,
+      "vertices": 177
+    },
+    {
+      "name": "chamomile-leaf:8",
+      "kind": "leaf",
+      "triangles": 3672,
+      "vertices": 2278
+    },
+    {
+      "name": "chamomile-flower:0 pedicel",
+      "kind": "rachis",
+      "triangles": 500,
+      "vertices": 277
+    },
+    {
+      "name": "chamomile-flower:0 rays",
+      "kind": "petal",
+      "triangles": 16320,
+      "vertices": 12030
+    },
+    {
+      "name": "chamomile-flower:0 domed disc",
+      "kind": "floret",
+      "triangles": 12243,
+      "vertices": 7672
+    },
+    {
+      "name": "chamomile-flower:0 involucre",
+      "kind": "calyx",
+      "triangles": 5216,
+      "vertices": 4818
+    },
+    {
+      "name": "chamomile-flower:1 pedicel",
+      "kind": "rachis",
+      "triangles": 500,
+      "vertices": 277
+    },
+    {
+      "name": "chamomile-flower:1 rays",
+      "kind": "petal",
+      "triangles": 15232,
+      "vertices": 11228
+    },
+    {
+      "name": "chamomile-flower:1 domed disc",
+      "kind": "floret",
+      "triangles": 12511,
+      "vertices": 7848
+    },
+    {
+      "name": "chamomile-flower:1 involucre",
+      "kind": "calyx",
+      "triangles": 5216,
+      "vertices": 4818
+    },
+    {
+      "name": "chamomile-flower:2 pedicel",
+      "kind": "rachis",
+      "triangles": 500,
+      "vertices": 277
+    },
+    {
+      "name": "chamomile-flower:2 rays",
+      "kind": "petal",
+      "triangles": 14144,
+      "vertices": 10426
+    },
+    {
+      "name": "chamomile-flower:2 domed disc",
+      "kind": "floret",
+      "triangles": 12094,
+      "vertices": 7577
+    },
+    {
+      "name": "chamomile-flower:2 involucre",
+      "kind": "calyx",
+      "triangles": 5216,
+      "vertices": 4818
+    },
+    {
+      "name": "chamomile-flower:3 pedicel",
+      "kind": "rachis",
+      "triangles": 500,
+      "vertices": 277
+    },
+    {
+      "name": "chamomile-flower:3 rays",
+      "kind": "petal",
+      "triangles": 16320,
+      "vertices": 12030
+    },
+    {
+      "name": "chamomile-flower:3 domed disc",
+      "kind": "floret",
+      "triangles": 12356,
+      "vertices": 7745
+    },
+    {
+      "name": "chamomile-flower:3 involucre",
+      "kind": "calyx",
+      "triangles": 5216,
+      "vertices": 4818
+    },
+    {
+      "name": "chamomile-flower:4 pedicel",
+      "kind": "rachis",
+      "triangles": 500,
+      "vertices": 277
+    },
+    {
+      "name": "chamomile-flower:4 rays",
+      "kind": "petal",
+      "triangles": 13056,
+      "vertices": 9624
+    },
+    {
+      "name": "chamomile-flower:4 domed disc",
+      "kind": "floret",
+      "triangles": 11975,
+      "vertices": 7496
+    },
+    {
+      "name": "chamomile-flower:4 involucre",
+      "kind": "calyx",
+      "triangles": 5216,
+      "vertices": 4818
+    },
+    {
+      "name": "chamomile-flower:5 pedicel",
+      "kind": "rachis",
+      "triangles": 500,
+      "vertices": 277
+    },
+    {
+      "name": "chamomile-flower:5 rays",
+      "kind": "petal",
+      "triangles": 11968,
+      "vertices": 8822
+    },
+    {
+      "name": "chamomile-flower:5 domed disc",
+      "kind": "floret",
+      "triangles": 11785,
+      "vertices": 7372
+    },
+    {
+      "name": "chamomile-flower:5 involucre",
+      "kind": "calyx",
+      "triangles": 5216,
+      "vertices": 4818
+    },
+    {
+      "name": "chamomile-bud:0 pedicel",
+      "kind": "rachis",
+      "triangles": 322,
+      "vertices": 186
+    },
+    {
+      "name": "chamomile-bud:0 wrapped bud",
+      "kind": "calyx",
+      "triangles": 3408,
+      "vertices": 3243
+    },
+    {
+      "name": "chamomile-bud:1 pedicel",
+      "kind": "rachis",
+      "triangles": 322,
+      "vertices": 186
+    },
+    {
+      "name": "chamomile-bud:1 wrapped bud",
+      "kind": "calyx",
+      "triangles": 3488,
+      "vertices": 3264
+    },
+    {
+      "name": "chamomile-bud:1 folded white tips",
+      "kind": "petal",
+      "triangles": 3328,
+      "vertices": 3354
+    },
+    {
+      "name": "chamomile-bud:1 emerging florets",
+      "kind": "floret",
+      "triangles": 2870,
+      "vertices": 2091
+    }
+  ],
+  "cases": [
+    {
+      "vase": "vase",
+      "items": [
+        {
+          "id": 1,
+          "type": "chamomile",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "chamomile-leaf:0",
+            "chamomile-leaf:1",
+            "chamomile-leaf:5",
+            "chamomile-flower:1",
+            "chamomile-flower:5"
+          ],
+          "inserted": true,
+          "depth": 0.048,
+          "anchor": [
+            -0.007,
+            0
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.35,
+          "twist": 0,
+          "free": [
+            0.12,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 2,
+          "type": "tulip",
+          "variant": "pink",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "tulip-leaf:0",
+            "tulip-leaf:1",
+            "tulip-leaf:2"
+          ],
+          "inserted": true,
+          "depth": 0.05552940491944989,
+          "anchor": [
+            0.006000000000000002,
+            0.003000000000000001
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.33,
+          "twist": 0,
+          "free": [
+            0.18000000000000005,
+            0.16000000000000003,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.054214084206249534,
+          "anchor": [
+            0.002000000000000001,
+            -0.008999999999999998
+          ],
+          "tiltX": 0.32000000000000023,
+          "tiltZ": 0,
+          "twist": 0,
+          "free": [
+            0.2400000000000001,
+            0.16000000000000003,
+            0
+          ],
+          "vaseFlex": {
+            "branch:0": [
+              0.8694754500534276,
+              -0.3677207387180081
+            ]
+          }
+        }
+      ],
+      "actualTrianglePairs": 16,
+      "actualIntersections": 0,
+      "vaseUnchanged": true
+    },
+    {
+      "vase": "cylinder",
+      "items": [
+        {
+          "id": 1,
+          "type": "chamomile",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "chamomile-leaf:0",
+            "chamomile-leaf:1",
+            "chamomile-leaf:5",
+            "chamomile-flower:1",
+            "chamomile-flower:5"
+          ],
+          "inserted": true,
+          "depth": 0.048,
+          "anchor": [
+            -0.007,
+            0
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.35,
+          "twist": 0,
+          "free": [
+            0.12,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 2,
+          "type": "tulip",
+          "variant": "pink",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "tulip-leaf:0",
+            "tulip-leaf:1",
+            "tulip-leaf:2"
+          ],
+          "inserted": true,
+          "depth": 0.055529404919449986,
+          "anchor": [
+            0.006,
+            0.003
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.33,
+          "twist": 0,
+          "free": [
+            0.17999999999999997,
+            0.15999999999999992,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.0025424912232767166,
+          "anchor": [
+            0.0018004922234874964,
+            -0.008057382015802412
+          ],
+          "tiltX": 0,
+          "tiltZ": 0,
+          "twist": 0,
+          "free": [
+            0.24000000000000005,
+            0.16000000000000003,
+            0
+          ],
+          "vaseFlex": {}
+        }
+      ],
+      "actualTrianglePairs": 28,
+      "actualIntersections": 0,
+      "vaseUnchanged": true
+    }
+  ],
+  "rayPairs": 75,
+  "rayCrossings": 0,
+  "optics": [
+    {
+      "thicknessMM": 0.01,
+      "reflection": [
+        0.26987648738383113,
+        0.28027057685666285,
+        0.29513577678599723
+      ],
+      "transmission": [
+        0.7293238719636261,
+        0.7185302363344326,
+        0.7024675030639878
+      ]
+    },
+    {
+      "thicknessMM": 0.02,
+      "reflection": [
+        0.4247039834632649,
+        0.4373056213809806,
+        0.45466989145033676
+      ],
+      "transmission": [
+        0.5736976110083672,
+        0.5602980030423577,
+        0.54054481771628
+      ]
+    },
+    {
+      "thicknessMM": 0.04,
+      "reflection": [
+        0.5952479704542459,
+        0.6070523872680504,
+        0.6221393767608634
+      ],
+      "transmission": [
+        0.40155965950748473,
+        0.38816506714691074,
+        0.36833203266730735
+      ]
+    },
+    {
+      "thicknessMM": 0.06,
+      "reflection": [
+        0.6869021043493284,
+        0.696755372132735,
+        0.7081547541587957
+      ],
+      "transmission": [
+        0.3083178632233487,
+        0.2960904911735355,
+        0.27763366209760415
+      ]
+    },
+    {
+      "thicknessMM": 0.1,
+      "reflection": [
+        0.782625369029813,
+        0.788985848217836,
+        0.7938756940405203
+      ],
+      "transmission": [
+        0.2094454684859432,
+        0.19917749552811428,
+        0.18279596393938333
+      ]
+    }
+  ],
+  "headClearance": {
+    "pairs": 0,
+    "intersections": 0
+  },
+  "floretClearance": {
+    "florets": 2039,
+    "actualTrianglePairs": 6484,
+    "intersections": 0
+  },
+  "headStemClearance": {
+    "actualTrianglePairs": 5,
+    "intersections": 0
+  },
+  "triangles": 249870,
+  "scope": "Finite source data, exposed ray separation, separate head clearance, white thin-layer energy and two pruned chamomile/tulip/eucalyptus insertion cases. Tissue roots intentionally join; not a guarantee for arbitrary poses."
+}

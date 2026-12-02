@@ -1,0 +1,2 @@
+export function visualWind(strength){const w=Math.max(0,Math.min(.8,strength));if(!w)return 0;return Math.min(.8,.35*1.55*Math.pow(w/.35,.72)*(1-Math.exp(-w/.015)));}
+export function windLoads(strength,time,phase){const w=Math.max(0,strength),v=visualWind(w),gust=.23*Math.sin(time*1.05+phase*.22)+.10*Math.sin(time*2.43+.65+phase*.1);return{x:.55*w+v*gust,z:v*(.12*Math.sin(time*.83+.4)+.055*Math.sin(time*1.89+phase))};}

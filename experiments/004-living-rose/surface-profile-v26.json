@@ -1,0 +1,6 @@
+{
+  "version": 26,
+  "petal": {"specularIntensity": 0.56, "normalScale": 0.55, "roughness": 0.99, "wetCoat": 0.55, "wetCoatRoughness": 0.25, "wetRoughnessReduction": 0.08},
+  "leaf": {"wetCoat": 0.48, "wetCoatRoughness": 0.23, "wetRoughnessReduction": 0.06},
+  "interpretation": "Controlled dry cuticle study. Body pigment, diffuse transmission and accepted transport stay fixed. Art-directed parameters, not measured plant optical constants."
+}

@@ -1,0 +1,129 @@
+{
+  "id": "quiet-conversation",
+  "title": "相依 · 午后",
+  "vase": "vase",
+  "revision": 6,
+  "entries": [
+    {
+      "id": 1,
+      "type": "rose",
+      "pose": {
+        "inserted": true,
+        "cut": 0.088,
+        "depth": 0.05,
+        "anchor": [
+          0.005,
+          0.008
+        ],
+        "tiltX": 0.19,
+        "tiltZ": -0.09,
+        "twist": 0.1,
+        "branchCuts": {
+          "branch:0": 0.01,
+          "branch:1": 0.01,
+          "branch:2": 0.01
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "calla",
+      "pose": {
+        "inserted": true,
+        "cut": 0.07,
+        "depth": 0.055,
+        "anchor": [
+          -0.009,
+          -0.003
+        ],
+        "tiltX": -0.04,
+        "tiltZ": 0.31,
+        "twist": 0.75
+      }
+    },
+    {
+      "id": 4,
+      "type": "eucalyptus",
+      "form": 0,
+      "variant": "silver",
+      "detach": {
+        "parent": 0,
+        "threshold": 0.3
+      },
+      "pose": {
+        "inserted": true,
+        "cut": 0,
+        "depth": 0.008,
+        "anchor": [
+          -0.013,
+          -0.006
+        ],
+        "tiltX": -0.25,
+        "tiltZ": 0.64,
+        "twist": 1,
+        "removed": [
+          "lateral:0:1:0",
+          "lateral:0:1:1"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "type": "eucalyptus",
+      "form": 1,
+      "variant": "silver",
+      "detach": {
+        "parent": 1,
+        "threshold": 0.15
+      },
+      "pose": {
+        "inserted": true,
+        "cut": 0,
+        "depth": 0.006,
+        "anchor": [
+          0.01,
+          -0.009
+        ],
+        "tiltX": -0.48,
+        "tiltZ": -0.6,
+        "twist": -1,
+        "removed": [
+          "lateral:1:0:0",
+          "lateral:1:0:1"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "type": "tulip",
+      "variant": "pink",
+      "pose": {
+        "id": 6,
+        "type": "tulip",
+        "variant": "pink",
+        "cut": 0.088,
+        "branchCuts": {},
+        "removed": [
+          "tulip-leaf:0",
+          "tulip-leaf:1",
+          "tulip-leaf:2"
+        ],
+        "inserted": true,
+        "depth": 0.049,
+        "anchor": [
+          -2.1125157285291842e-18,
+          -0.0115
+        ],
+        "tiltX": -0.33,
+        "tiltZ": -0.42,
+        "twist": -0.4,
+        "free": [
+          0.082,
+          0.11499999999999999,
+          0
+        ],
+        "vaseFlex": {}
+      }
+    }
+  ]
+}

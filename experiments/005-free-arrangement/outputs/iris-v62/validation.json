@@ -1,0 +1,471 @@
+{
+  "passed": true,
+  "spec": {
+    "species": "Iris — blue-violet reference study",
+    "palette": "blue-violet with yellow signals",
+    "standards": 3,
+    "falls": 3,
+    "styles": 3,
+    "anthers": 3,
+    "leaves": 2,
+    "buds": 1,
+    "bearded": false,
+    "intention": "期许",
+    "reference": "User photograph; exact taxon and cultivar not verified"
+  },
+  "parts": [
+    {
+      "name": "Iris main stem",
+      "kind": "stem",
+      "organ": "stem",
+      "triangles": 2268
+    },
+    {
+      "name": "iris-leaf:0 midrib",
+      "kind": "rachis",
+      "organ": "rachis",
+      "triangles": 444
+    },
+    {
+      "name": "iris-leaf:0",
+      "kind": "leaf",
+      "organ": "leaf",
+      "triangles": 3656
+    },
+    {
+      "name": "iris-leaf:1 midrib",
+      "kind": "rachis",
+      "organ": "rachis",
+      "triangles": 444
+    },
+    {
+      "name": "iris-leaf:1",
+      "kind": "leaf",
+      "organ": "leaf",
+      "triangles": 3656
+    },
+    {
+      "name": "iris-flower:0 pedicel",
+      "kind": "rachis",
+      "organ": "rachis",
+      "triangles": 380
+    },
+    {
+      "name": "iris-flower:0 inferior ovary",
+      "kind": "calyx",
+      "organ": "ovary",
+      "triangles": 1480
+    },
+    {
+      "name": "iris-flower:0 perianth tube",
+      "kind": "calyx",
+      "organ": "floral-tube",
+      "triangles": 1480
+    },
+    {
+      "name": "iris-flower:0 fused style base",
+      "kind": "calyx",
+      "organ": "floral-tube",
+      "triangles": 2232
+    },
+    {
+      "name": "iris-flower:0 spathe 0",
+      "kind": "calyx",
+      "organ": "spathe",
+      "triangles": 2576
+    },
+    {
+      "name": "iris-flower:0 spathe 1",
+      "kind": "calyx",
+      "organ": "spathe",
+      "triangles": 2576
+    },
+    {
+      "name": "iris-flower:0 fall 0",
+      "kind": "petal",
+      "organ": "fall",
+      "triangles": 9616
+    },
+    {
+      "name": "iris-flower:0 fall 1",
+      "kind": "petal",
+      "organ": "fall",
+      "triangles": 9616
+    },
+    {
+      "name": "iris-flower:0 fall 2",
+      "kind": "petal",
+      "organ": "fall",
+      "triangles": 9616
+    },
+    {
+      "name": "iris-flower:0 standard 0",
+      "kind": "petal",
+      "organ": "standard",
+      "triangles": 9616
+    },
+    {
+      "name": "iris-flower:0 standard 1",
+      "kind": "petal",
+      "organ": "standard",
+      "triangles": 9616
+    },
+    {
+      "name": "iris-flower:0 standard 2",
+      "kind": "petal",
+      "organ": "standard",
+      "triangles": 9616
+    },
+    {
+      "name": "iris-flower:0 petaloid style 0",
+      "kind": "petal",
+      "organ": "style",
+      "triangles": 4320
+    },
+    {
+      "name": "iris-flower:0 stigmatic lip 0",
+      "kind": "petal",
+      "organ": "stigma",
+      "triangles": 608
+    },
+    {
+      "name": "iris-flower:0 anther 0",
+      "kind": "anther",
+      "organ": "anther",
+      "triangles": 1036
+    },
+    {
+      "name": "iris-flower:0 petaloid style 1",
+      "kind": "petal",
+      "organ": "style",
+      "triangles": 4320
+    },
+    {
+      "name": "iris-flower:0 stigmatic lip 1",
+      "kind": "petal",
+      "organ": "stigma",
+      "triangles": 608
+    },
+    {
+      "name": "iris-flower:0 anther 1",
+      "kind": "anther",
+      "organ": "anther",
+      "triangles": 1036
+    },
+    {
+      "name": "iris-flower:0 petaloid style 2",
+      "kind": "petal",
+      "organ": "style",
+      "triangles": 4320
+    },
+    {
+      "name": "iris-flower:0 stigmatic lip 2",
+      "kind": "petal",
+      "organ": "stigma",
+      "triangles": 608
+    },
+    {
+      "name": "iris-flower:0 anther 2",
+      "kind": "anther",
+      "organ": "anther",
+      "triangles": 1036
+    },
+    {
+      "name": "Iris bud branch",
+      "kind": "rachis",
+      "organ": "rachis",
+      "triangles": 580
+    },
+    {
+      "name": "iris-bud:0 enclosed body",
+      "kind": "calyx",
+      "organ": "calyx",
+      "triangles": 544
+    },
+    {
+      "name": "iris-bud:0 spathe 0",
+      "kind": "calyx",
+      "organ": "calyx",
+      "triangles": 1040
+    },
+    {
+      "name": "iris-bud:0 spathe 1",
+      "kind": "calyx",
+      "organ": "calyx",
+      "triangles": 1040
+    },
+    {
+      "name": "iris-bud:0 furled tepals",
+      "kind": "petal",
+      "organ": "bud",
+      "triangles": 2088
+    }
+  ],
+  "petalPairs": 31,
+  "petalIntersections": [],
+  "leafStemPairs": 2,
+  "cases": [
+    {
+      "vase": "vase",
+      "items": [
+        {
+          "id": 1,
+          "type": "iris",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "iris-leaf:0",
+            "iris-leaf:1"
+          ],
+          "inserted": true,
+          "depth": 0.06,
+          "anchor": [
+            -0.007,
+            0
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.26999999999999996,
+          "twist": 0,
+          "free": [
+            0.12,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 2,
+          "type": "tulip",
+          "variant": "pink",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "tulip-leaf:0",
+            "tulip-leaf:1",
+            "tulip-leaf:2"
+          ],
+          "inserted": true,
+          "depth": 0.019056599389018474,
+          "anchor": [
+            0.006,
+            0.003
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.33,
+          "twist": 0,
+          "free": [
+            0.17999999999999997,
+            0.15999999999999998,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.04496065677956172,
+          "anchor": [
+            0.0020000000000000005,
+            -0.009
+          ],
+          "tiltX": 0.3200000000000002,
+          "tiltZ": 0,
+          "twist": 0,
+          "free": [
+            0.23999999999999996,
+            0.16000000000000003,
+            0
+          ],
+          "vaseFlex": {}
+        }
+      ],
+      "actualTrianglePairs": 11,
+      "actualIntersections": 0,
+      "vaseUnchanged": true
+    },
+    {
+      "vase": "cylinder",
+      "items": [
+        {
+          "id": 1,
+          "type": "iris",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "iris-leaf:0",
+            "iris-leaf:1"
+          ],
+          "inserted": true,
+          "depth": 0.06,
+          "anchor": [
+            -0.007,
+            0
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.26999999999999996,
+          "twist": 0,
+          "free": [
+            0.12,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 2,
+          "type": "tulip",
+          "variant": "pink",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "tulip-leaf:0",
+            "tulip-leaf:1",
+            "tulip-leaf:2"
+          ],
+          "inserted": true,
+          "depth": 0.01905659938901846,
+          "anchor": [
+            0.006000000000000002,
+            0.003000000000000001
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.33,
+          "twist": 0,
+          "free": [
+            0.17999999999999997,
+            0.15999999999999998,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.003999999999999974,
+          "anchor": [
+            0.0018004922234874968,
+            -0.008057382015802412
+          ],
+          "tiltX": 0,
+          "tiltZ": 0,
+          "twist": 0,
+          "free": [
+            0.24,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        }
+      ],
+      "actualTrianglePairs": 11,
+      "actualIntersections": 0,
+      "vaseUnchanged": true
+    }
+  ],
+  "preservedParts": [
+    "Iris main stem",
+    "iris-leaf:0 midrib",
+    "iris-leaf:0",
+    "iris-leaf:1 midrib",
+    "iris-leaf:1",
+    "iris-flower:0 pedicel",
+    "iris-flower:0 inferior ovary",
+    "iris-flower:0 spathe 0",
+    "iris-flower:0 spathe 1",
+    "Iris bud branch",
+    "iris-bud:0 enclosed body",
+    "iris-bud:0 spathe 0",
+    "iris-bud:0 spathe 1",
+    "iris-bud:0 furled tepals"
+  ],
+  "preservedTepals": [
+    "iris-flower:0 fall 0",
+    "iris-flower:0 fall 1",
+    "iris-flower:0 fall 2",
+    "iris-flower:0 standard 0",
+    "iris-flower:0 standard 1",
+    "iris-flower:0 standard 2"
+  ],
+  "preservedTepalFreeRegionMinV": 0.28,
+  "sheathTrianglePairs": 7,
+  "sheathTipsBelowFlower": true,
+  "antherTrianglePairs": 13,
+  "antherIntersections": [],
+  "lipRoofClearancePairs": 3,
+  "distalRims": {
+    "fall": [
+      0.016047587214788574,
+      0.014657804518542438,
+      0.012948061478947254
+    ],
+    "standard": [
+      0.018585663854062223,
+      0.01635100595241687,
+      0.017636873648584107
+    ]
+  },
+  "triangles": 102072,
+  "scope": "Finite rest-shape lamina separation outside basal22%, leaf/stem clearance outside basal6.5%, bud/bloom separation, sheath/sheath/ovary/lamina separation beyond basal16%, curved distal rims, and two selected pruned mixed insertions; floral tissue roots intentionally join."
+}

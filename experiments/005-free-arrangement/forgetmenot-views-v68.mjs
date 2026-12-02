@@ -1,0 +1,10 @@
+import * as T from 'three';
+export function forgetFrame(template,view='whole',aspect=1.25){let center=template.head.clone(),direction=new T.Vector3(.15,.22,1).normalize(),distance=.25;
+ const flower=template.flowers.find(f=>f.key==='forgetmenot-flower:12')||template.flowers[9];
+ if(['flower','floret'].includes(view)){center.set(...flower.center);direction.set(...flower.axis);distance=.025;}
+ if(['bloom','side','top','back'].includes(view)){const b=new T.Box3();for(const p of template.meshes)if(p.kind==='petal')b.union(p.geometry.boundingBox);center=b.getCenter(new T.Vector3());distance=.29;if(view==='side')direction.set(1,.12,.08).normalize();if(view==='top')direction.set(.02,1,.03).normalize();if(view==='back')direction.set(-.2,.2,-1).normalize();}
+ if(view==='bud'||view==='bud-side'){const bud=template.buds.find(b=>b.parent===1);center.set(...bud.center);distance=.025;direction.set(.2,.4,1).normalize();if(view==='bud-side')direction.set(1,-.1,-.55).normalize();}
+ if(view==='junction'){const part=template.meshes.find(p=>p.kind==='calyx'&&p.leafKey===flower.key);center=part.geometry.boundingBox.getCenter(new T.Vector3());direction.set(...flower.axis).negate().add(new T.Vector3(.5,-.2,.1)).normalize();distance=.022;}
+ if(view==='leaf'){const p=template.meshes.find(p=>p.kind==='leaf');center=p.geometry.boundingBox.getCenter(new T.Vector3());direction.set(.25,1,.6).normalize();distance=.12;}
+ if(view==='whole'||view==='card'){const b=new T.Box3();for(const p of template.meshes)if(view!=='card'||p.kind==='petal'||p.kind==='bud')b.union(p.geometry.boundingBox);center=b.getCenter(new T.Vector3());const right=new T.Vector3(direction.z,0,-direction.x).normalize(),up=new T.Vector3().crossVectors(direction,right).normalize(),tv=Math.tan(Math.PI/12),th=tv*aspect;distance=.1;for(const x of[b.min.x,b.max.x])for(const y of[b.min.y,b.max.y])for(const z of[b.min.z,b.max.z]){const p=new T.Vector3(x,y,z).sub(center);distance=Math.max(distance,p.dot(direction)+Math.abs(p.dot(right))/th,p.dot(direction)+Math.abs(p.dot(up))/tv);}distance*=1.12;}
+ return{center,direction,distance};}

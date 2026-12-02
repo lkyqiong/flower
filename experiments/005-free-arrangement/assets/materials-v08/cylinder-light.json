@@ -1,0 +1,39 @@
+{
+  "version": 5,
+  "method": "Fixed ceramic mesh visibility to two rectangular softboxes; 4x4 cosine/distance-weighted area samples, actual triangle ray occlusion. A practical scalar visibility factor for LTC diffuse/specular, not full dynamic path tracing.",
+  "vertexCount": 33669,
+  "positionSHA256": "4e963618729eec2fd449b58b653934da2e6b8bcbb9f54951834414164475d92f",
+  "lights": [
+    {
+      "position": [
+        -0.22,
+        0.27,
+        0.25
+      ],
+      "intensity": 6,
+      "width": 0.22,
+      "height": 0.4,
+      "color": 16775406
+    },
+    {
+      "position": [
+        0.24,
+        0.18,
+        -0.12
+      ],
+      "intensity": 1,
+      "width": 0.35,
+      "height": 0.32,
+      "color": 15397109
+    }
+  ],
+  "target": [
+    0,
+    0.12,
+    0
+  ],
+  "samplesPerLight": 16,
+  "rays": 537167,
+  "occluded": 269677,
+  "elapsedMs": 1055.3407000000002
+}

@@ -1,0 +1,767 @@
+{
+  "normalTransport": "inner-folds-v32",
+  "opticalProfile": "tissue-v31",
+  "leafTransport": "Front faces scatter once; exit back faces transparent, no double lamina absorption",
+  "modelSHA256": "4f16725e3acde0221edc1c8b074254ca6600e98921e8fae1d08f19ede99243ed",
+  "samples": 1024,
+  "bounces": 15,
+  "device": "native Cycles OptiX",
+  "meaning": "Dual-sided diffuse reflected/transmitted surface radiance, camera independent approximation. Glossy disabled. No live ray tracing implied. Fixed one-flower self-occlusion; inter-flower occlusion is not baked.",
+  "lights": {
+    "garden": {
+      "file": "diffuse-cache-v32-garden.bin",
+      "seconds": 98.25,
+      "bytes": 7406352,
+      "min": 0.0,
+      "max": 0.8574001789093018,
+      "mean": 0.04440522938966751,
+      "sha256": "89ef3dc73fe65990530cc399486308d3718bdc3bbbbe59847d36f4fa53605d52"
+    },
+    "studio": {
+      "file": "diffuse-cache-v32-studio.bin",
+      "seconds": 95.7,
+      "bytes": 7406352,
+      "min": 0.0,
+      "max": 1.3844881057739258,
+      "mean": 0.05761541426181793,
+      "sha256": "e7a9e7cdcc01a3ba95392f9c54f4e90cad30d0bb1cf4f05bcee2711fe920af88"
+    },
+    "backlight": {
+      "file": "diffuse-cache-v32-backlight.bin",
+      "seconds": 93.03,
+      "bytes": 7406352,
+      "min": 0.0,
+      "max": 1.4754084348678589,
+      "mean": 0.03472299501299858,
+      "sha256": "65ca2deb717e94efa9436c2e18ca5b2afc42eb1be86ca0ca718136bfdc287583"
+    }
+  },
+  "meshes": [
+    {
+      "name": "petal-0",
+      "offset": 0,
+      "count": 2401
+    },
+    {
+      "name": "petal-1",
+      "offset": 7203,
+      "count": 2401
+    },
+    {
+      "name": "petal-2",
+      "offset": 14406,
+      "count": 2401
+    },
+    {
+      "name": "petal-3",
+      "offset": 21609,
+      "count": 2401
+    },
+    {
+      "name": "petal-4",
+      "offset": 28812,
+      "count": 2401
+    },
+    {
+      "name": "petal-5",
+      "offset": 36015,
+      "count": 2401
+    },
+    {
+      "name": "petal-6",
+      "offset": 43218,
+      "count": 2401
+    },
+    {
+      "name": "petal-7",
+      "offset": 50421,
+      "count": 2401
+    },
+    {
+      "name": "petal-8",
+      "offset": 57624,
+      "count": 2401
+    },
+    {
+      "name": "petal-9",
+      "offset": 64827,
+      "count": 2401
+    },
+    {
+      "name": "petal-10",
+      "offset": 72030,
+      "count": 2401
+    },
+    {
+      "name": "petal-11",
+      "offset": 79233,
+      "count": 2401
+    },
+    {
+      "name": "petal-12",
+      "offset": 86436,
+      "count": 2401
+    },
+    {
+      "name": "petal-13",
+      "offset": 93639,
+      "count": 2401
+    },
+    {
+      "name": "petal-14",
+      "offset": 100842,
+      "count": 2401
+    },
+    {
+      "name": "petal-15",
+      "offset": 108045,
+      "count": 2401
+    },
+    {
+      "name": "petal-16",
+      "offset": 115248,
+      "count": 2401
+    },
+    {
+      "name": "petal-17",
+      "offset": 122451,
+      "count": 2401
+    },
+    {
+      "name": "petal-18",
+      "offset": 129654,
+      "count": 2401
+    },
+    {
+      "name": "petal-19",
+      "offset": 136857,
+      "count": 2401
+    },
+    {
+      "name": "petal-20",
+      "offset": 144060,
+      "count": 2401
+    },
+    {
+      "name": "petal-21",
+      "offset": 151263,
+      "count": 2401
+    },
+    {
+      "name": "petal-22",
+      "offset": 158466,
+      "count": 2401
+    },
+    {
+      "name": "petal-23",
+      "offset": 165669,
+      "count": 2401
+    },
+    {
+      "name": "petal-24",
+      "offset": 172872,
+      "count": 2401
+    },
+    {
+      "name": "petal-25",
+      "offset": 180075,
+      "count": 2401
+    },
+    {
+      "name": "petal-26",
+      "offset": 187278,
+      "count": 2401
+    },
+    {
+      "name": "petal-27",
+      "offset": 194481,
+      "count": 2401
+    },
+    {
+      "name": "petal-28",
+      "offset": 201684,
+      "count": 2401
+    },
+    {
+      "name": "petal-29",
+      "offset": 208887,
+      "count": 2401
+    },
+    {
+      "name": "petal-30",
+      "offset": 216090,
+      "count": 2401
+    },
+    {
+      "name": "petal-31",
+      "offset": 223293,
+      "count": 2401
+    },
+    {
+      "name": "petal-32",
+      "offset": 230496,
+      "count": 2401
+    },
+    {
+      "name": "petal-33",
+      "offset": 237699,
+      "count": 2401
+    },
+    {
+      "name": "petal-34",
+      "offset": 244902,
+      "count": 2401
+    },
+    {
+      "name": "petal-35",
+      "offset": 252105,
+      "count": 2401
+    },
+    {
+      "name": "petal-36",
+      "offset": 259308,
+      "count": 2401
+    },
+    {
+      "name": "petal-37",
+      "offset": 266511,
+      "count": 2401
+    },
+    {
+      "name": "petal-38",
+      "offset": 273714,
+      "count": 2401
+    },
+    {
+      "name": "petal-39",
+      "offset": 280917,
+      "count": 2401
+    },
+    {
+      "name": "petal-40",
+      "offset": 288120,
+      "count": 2401
+    },
+    {
+      "name": "petal-41",
+      "offset": 295323,
+      "count": 2401
+    },
+    {
+      "name": "petal-42",
+      "offset": 302526,
+      "count": 2401
+    },
+    {
+      "name": "petal-43",
+      "offset": 309729,
+      "count": 2401
+    },
+    {
+      "name": "petal-44",
+      "offset": 316932,
+      "count": 2401
+    },
+    {
+      "name": "petal-45",
+      "offset": 324135,
+      "count": 2401
+    },
+    {
+      "name": "petal-46",
+      "offset": 331338,
+      "count": 2401
+    },
+    {
+      "name": "petal-47",
+      "offset": 338541,
+      "count": 2401
+    },
+    {
+      "name": "petal-48",
+      "offset": 345744,
+      "count": 2401
+    },
+    {
+      "name": "petal-49",
+      "offset": 352947,
+      "count": 2401
+    },
+    {
+      "name": "petal-50",
+      "offset": 360150,
+      "count": 2401
+    },
+    {
+      "name": "petal-51",
+      "offset": 367353,
+      "count": 2401
+    },
+    {
+      "name": "petal-52",
+      "offset": 374556,
+      "count": 2401
+    },
+    {
+      "name": "petal-53",
+      "offset": 381759,
+      "count": 2401
+    },
+    {
+      "name": "petal-54",
+      "offset": 388962,
+      "count": 2401
+    },
+    {
+      "name": "petal-55",
+      "offset": 396165,
+      "count": 2401
+    },
+    {
+      "name": "petal-56",
+      "offset": 403368,
+      "count": 2401
+    },
+    {
+      "name": "petal-57",
+      "offset": 410571,
+      "count": 2401
+    },
+    {
+      "name": "petal-58",
+      "offset": 417774,
+      "count": 2401
+    },
+    {
+      "name": "petal-59",
+      "offset": 424977,
+      "count": 2401
+    },
+    {
+      "name": "petal-60",
+      "offset": 432180,
+      "count": 2401
+    },
+    {
+      "name": "petal-61",
+      "offset": 439383,
+      "count": 2401
+    },
+    {
+      "name": "petal-62",
+      "offset": 446586,
+      "count": 2401
+    },
+    {
+      "name": "petal-63",
+      "offset": 453789,
+      "count": 2401
+    },
+    {
+      "name": "petal-64",
+      "offset": 460992,
+      "count": 2401
+    },
+    {
+      "name": "petal-65",
+      "offset": 468195,
+      "count": 2401
+    },
+    {
+      "name": "petal-66",
+      "offset": 475398,
+      "count": 2401
+    },
+    {
+      "name": "petal-67",
+      "offset": 482601,
+      "count": 2401
+    },
+    {
+      "name": "petal-68",
+      "offset": 489804,
+      "count": 2401
+    },
+    {
+      "name": "petal-69",
+      "offset": 497007,
+      "count": 2401
+    },
+    {
+      "name": "petal-70",
+      "offset": 504210,
+      "count": 2401
+    },
+    {
+      "name": "Tapered flowering shoot",
+      "offset": 511413,
+      "count": 7866
+    },
+    {
+      "name": "Leaf 1 rachis",
+      "offset": 535011,
+      "count": 369
+    },
+    {
+      "name": "Node 1 stipule",
+      "offset": 536118,
+      "count": 189
+    },
+    {
+      "name": "Node 1 stipule",
+      "offset": 536685,
+      "count": 189
+    },
+    {
+      "name": "Leaflet 0-0 petiolule",
+      "offset": 537252,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 0-0",
+      "offset": 537441,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 0-0 raised midrib",
+      "offset": 550212,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 0-1 petiolule",
+      "offset": 550662,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 0-1",
+      "offset": 550851,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 0-1 raised midrib",
+      "offset": 563622,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 0-2 petiolule",
+      "offset": 564072,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 0-2",
+      "offset": 564261,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 0-2 raised midrib",
+      "offset": 577032,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 0-3 petiolule",
+      "offset": 577482,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 0-3",
+      "offset": 577671,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 0-3 raised midrib",
+      "offset": 590442,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 0-4 petiolule",
+      "offset": 590892,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 0-4",
+      "offset": 591081,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 0-4 raised midrib",
+      "offset": 603852,
+      "count": 150
+    },
+    {
+      "name": "Leaf 2 rachis",
+      "offset": 604302,
+      "count": 369
+    },
+    {
+      "name": "Node 2 stipule",
+      "offset": 605409,
+      "count": 189
+    },
+    {
+      "name": "Node 2 stipule",
+      "offset": 605976,
+      "count": 189
+    },
+    {
+      "name": "Leaflet 1-0 petiolule",
+      "offset": 606543,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 1-0",
+      "offset": 606732,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 1-0 raised midrib",
+      "offset": 619503,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 1-1 petiolule",
+      "offset": 619953,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 1-1",
+      "offset": 620142,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 1-1 raised midrib",
+      "offset": 632913,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 1-2 petiolule",
+      "offset": 633363,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 1-2",
+      "offset": 633552,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 1-2 raised midrib",
+      "offset": 646323,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 1-3 petiolule",
+      "offset": 646773,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 1-3",
+      "offset": 646962,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 1-3 raised midrib",
+      "offset": 659733,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 1-4 petiolule",
+      "offset": 660183,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 1-4",
+      "offset": 660372,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 1-4 raised midrib",
+      "offset": 673143,
+      "count": 150
+    },
+    {
+      "name": "Leaf 3 rachis",
+      "offset": 673593,
+      "count": 369
+    },
+    {
+      "name": "Node 3 stipule",
+      "offset": 674700,
+      "count": 189
+    },
+    {
+      "name": "Node 3 stipule",
+      "offset": 675267,
+      "count": 189
+    },
+    {
+      "name": "Leaflet 2-0 petiolule",
+      "offset": 675834,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 2-0",
+      "offset": 676023,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 2-0 raised midrib",
+      "offset": 688794,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 2-1 petiolule",
+      "offset": 689244,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 2-1",
+      "offset": 689433,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 2-1 raised midrib",
+      "offset": 702204,
+      "count": 150
+    },
+    {
+      "name": "Leaflet 2-2 petiolule",
+      "offset": 702654,
+      "count": 63
+    },
+    {
+      "name": "Leaflet 2-2",
+      "offset": 702843,
+      "count": 4257
+    },
+    {
+      "name": "Leaflet 2-2 raised midrib",
+      "offset": 715614,
+      "count": 150
+    },
+    {
+      "name": "Recurved prickle 0",
+      "offset": 716064,
+      "count": 190
+    },
+    {
+      "name": "Recurved prickle 1",
+      "offset": 716634,
+      "count": 190
+    },
+    {
+      "name": "Recurved prickle 2",
+      "offset": 717204,
+      "count": 190
+    },
+    {
+      "name": "Recurved prickle 3",
+      "offset": 717774,
+      "count": 190
+    },
+    {
+      "name": "Recurved prickle 4",
+      "offset": 718344,
+      "count": 190
+    },
+    {
+      "name": "Recurved prickle 5",
+      "offset": 718914,
+      "count": 190
+    },
+    {
+      "name": "Tapered flower receptacle",
+      "offset": 719484,
+      "count": 2964
+    },
+    {
+      "name": "Reflexed sepal 0",
+      "offset": 728376,
+      "count": 429
+    },
+    {
+      "name": "Reflexed sepal 1",
+      "offset": 729663,
+      "count": 429
+    },
+    {
+      "name": "Reflexed sepal 2",
+      "offset": 730950,
+      "count": 429
+    },
+    {
+      "name": "Reflexed sepal 3",
+      "offset": 732237,
+      "count": 429
+    },
+    {
+      "name": "Reflexed sepal 4",
+      "offset": 733524,
+      "count": 429
+    },
+    {
+      "name": "Leaflet 0-0 / lower skin",
+      "offset": 734811,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 0-1 / lower skin",
+      "offset": 749502,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 0-2 / lower skin",
+      "offset": 764193,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 0-3 / lower skin",
+      "offset": 778884,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 0-4 / lower skin",
+      "offset": 793575,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 1-0 / lower skin",
+      "offset": 808266,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 1-1 / lower skin",
+      "offset": 822957,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 1-2 / lower skin",
+      "offset": 837648,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 1-3 / lower skin",
+      "offset": 852339,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 1-4 / lower skin",
+      "offset": 867030,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 2-0 / lower skin",
+      "offset": 881721,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 2-1 / lower skin",
+      "offset": 896412,
+      "count": 4897
+    },
+    {
+      "name": "Leaflet 2-2 / lower skin",
+      "offset": 911103,
+      "count": 4897
+    }
+  ],
+  "floatCountPerSide": 925794
+}

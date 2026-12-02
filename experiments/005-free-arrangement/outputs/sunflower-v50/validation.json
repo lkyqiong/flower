@@ -1,0 +1,439 @@
+{
+  "passed": true,
+  "spec": {
+    "rays": 42,
+    "discFlorets": 1020,
+    "bracts": 30,
+    "discRadius": 0.022,
+    "stemRadius": 0.00265
+  },
+  "parts": [
+    {
+      "name": "Sunflower coarse stem",
+      "vertices": 2375,
+      "triangles": 4520,
+      "volume": 0.000004754728490652441
+    },
+    {
+      "name": "Sunflower stem and ciliate bract trichomes",
+      "vertices": 21600,
+      "triangles": 8640,
+      "volume": 4.711784464723718e-11
+    },
+    {
+      "name": "Sunflower domed receptacle",
+      "vertices": 2050,
+      "triangles": 4096,
+      "volume": 0.000006189581084384372
+    },
+    {
+      "name": "Sunflower disc bed",
+      "vertices": 2050,
+      "triangles": 4096,
+      "volume": 8.871556419327593e-7
+    },
+    {
+      "name": "Sunflower 1020 spiral tubular florets",
+      "vertices": 118301,
+      "triangles": 216966,
+      "volume": 0.0000010035901206472803
+    },
+    {
+      "name": "Sunflower 42 thin ray florets",
+      "vertices": 91476,
+      "triangles": 139776,
+      "volume": 5.61822107228919e-7
+    },
+    {
+      "name": "Sunflower involucral bracts 1",
+      "vertices": 8016,
+      "triangles": 10880,
+      "volume": 7.581964678154618e-8
+    },
+    {
+      "name": "Sunflower involucral bracts 2",
+      "vertices": 10020,
+      "triangles": 13600,
+      "volume": 8.57423001699973e-8
+    },
+    {
+      "name": "Sunflower involucral bracts 3",
+      "vertices": 12024,
+      "triangles": 16320,
+      "volume": 8.390509295751414e-8
+    },
+    {
+      "name": "Sunflower petiole 1",
+      "vertices": 431,
+      "triangles": 792,
+      "volume": 3.2144787596473755e-8
+    },
+    {
+      "name": "sunflower-leaf:0",
+      "vertices": 3350,
+      "triangles": 6696,
+      "volume": 5.54529723533098e-7
+    },
+    {
+      "name": "Sunflower petiole 2",
+      "vertices": 431,
+      "triangles": 792,
+      "volume": 2.9863484526756856e-8
+    },
+    {
+      "name": "sunflower-leaf:1",
+      "vertices": 3350,
+      "triangles": 6696,
+      "volume": 4.47374198800272e-7
+    },
+    {
+      "name": "Sunflower petiole 3",
+      "vertices": 431,
+      "triangles": 792,
+      "volume": 2.3217547192609215e-8
+    },
+    {
+      "name": "sunflower-leaf:2",
+      "vertices": 3350,
+      "triangles": 6696,
+      "volume": 2.596496354900363e-7
+    }
+  ],
+  "cases": [
+    {
+      "vase": "vase",
+      "actualTrianglePairs": 37,
+      "actualIntersections": 0,
+      "vaseUnchanged": true,
+      "items": [
+        {
+          "id": 1,
+          "type": "sunflower",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "sunflower-leaf:0"
+          ],
+          "inserted": true,
+          "depth": 0.028,
+          "anchor": [
+            -0.007,
+            0
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.29999999999999993,
+          "twist": 0,
+          "free": [
+            0.1,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 2,
+          "type": "tulip",
+          "variant": "pink",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "tulip-leaf:0",
+            "tulip-leaf:1",
+            "tulip-leaf:2"
+          ],
+          "inserted": true,
+          "depth": 0.015836107162155517,
+          "anchor": [
+            0.006000000000000002,
+            0.003000000000000001
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.33,
+          "twist": 0,
+          "free": [
+            0.15000000000000005,
+            0.16000000000000003,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.04127620312582982,
+          "anchor": [
+            0.0019999999999999996,
+            -0.009
+          ],
+          "tiltX": 0.32000000000000023,
+          "tiltZ": 0,
+          "twist": 0,
+          "free": [
+            0.19999999999999996,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        }
+      ],
+      "inserted": [
+        "sunflower",
+        "tulip",
+        "eucalyptus"
+      ]
+    },
+    {
+      "vase": "cylinder",
+      "actualTrianglePairs": 28,
+      "actualIntersections": 0,
+      "vaseUnchanged": true,
+      "items": [
+        {
+          "id": 1,
+          "type": "sunflower",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "sunflower-leaf:0"
+          ],
+          "inserted": true,
+          "depth": 0.028,
+          "anchor": [
+            -0.0069500000000000004,
+            0
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.29999999999999993,
+          "twist": 0,
+          "free": [
+            0.1,
+            0.16,
+            0
+          ],
+          "vaseFlex": {
+            "shoot": [
+              0.0236275324514218,
+              0.00041387929350911667
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "type": "tulip",
+          "variant": "pink",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "tulip-leaf:0",
+            "tulip-leaf:1",
+            "tulip-leaf:2"
+          ],
+          "inserted": true,
+          "depth": 0.015813971613216175,
+          "anchor": [
+            0.006000000000000002,
+            0.003000000000000001
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.33,
+          "twist": 0,
+          "free": [
+            0.15000000000000008,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.003999999999999974,
+          "anchor": [
+            0.0018004922234874968,
+            -0.008057382015802412
+          ],
+          "tiltX": 0.0612893350358352,
+          "tiltZ": 0.14779586398429811,
+          "twist": -1.5707963267948972,
+          "free": [
+            0.2,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        }
+      ],
+      "inserted": [
+        "sunflower",
+        "tulip",
+        "eucalyptus"
+      ]
+    }
+  ],
+  "optics": [
+    {
+      "thicknessMM": 0.015,
+      "reflection": [
+        0.272059028828821,
+        0.3008997896309227,
+        0.3153333537083531
+      ],
+      "transmission": [
+        0.7252450671976365,
+        0.6908890387332418,
+        0.6309178241769653
+      ]
+    },
+    {
+      "thicknessMM": 0.04,
+      "reflection": [
+        0.4970147689751082,
+        0.5274846896024551,
+        0.5073214550848237
+      ],
+      "transmission": [
+        0.4958196546688343,
+        0.4508466242633409,
+        0.359122758484227
+      ]
+    },
+    {
+      "thicknessMM": 0.07,
+      "reflection": [
+        0.6301062067576496,
+        0.6505258690638568,
+        0.5835503904845246
+      ],
+      "transmission": [
+        0.35741836676632105,
+        0.3121811157360175,
+        0.20633352378062286
+      ]
+    },
+    {
+      "thicknessMM": 0.12,
+      "reflection": [
+        0.7380828811639581,
+        0.7410569777157732,
+        0.617349534478935
+      ],
+      "transmission": [
+        0.2407741340979386,
+        0.1973383668075306,
+        0.08936119150391474
+      ]
+    }
+  ],
+  "rayWidthAdjustment": {
+    "minimumScale": 0.94,
+    "adjustedBlades": 6
+  },
+  "bractGrowth": {
+    "continuousSpiral": true,
+    "minimumWidthScale": 0.6,
+    "maximumRearLayerMM": 5.3
+  },
+  "floretStages": {
+    "bud": 99,
+    "opening": 147,
+    "staminate": 327,
+    "pistillate": 330,
+    "spent": 117
+  },
+  "rayThicknessMicrons": {
+    "edge": 19,
+    "body": 50.44738980606941
+  },
+  "rayCrossings": 0,
+  "authoredLaminaNormals": true,
+  "closedRims": true,
+  "rayAmbient": {
+    "baked": true,
+    "grid": [
+      9,
+      25
+    ],
+    "hemisphereSamples": 24,
+    "min": 97,
+    "max": 255
+  },
+  "maximumRayLayerMM": 7.0200000000000005,
+  "bractClearance": {
+    "bracts": 30,
+    "actualBractPairs": 69,
+    "actualBractRayPairs": 50,
+    "intersections": 0
+  },
+  "floretClearance": {
+    "actualNeighbourPairs": 5849,
+    "allFloretBoxPairs": 684,
+    "intersections": 0,
+    "minimumCellGapMicrons": 36,
+    "maxViolationMetres": 9.341585751109584e-10
+  },
+  "rayDiscIntersections": 0,
+  "totalTriangles": 441358,
+  "scope": "Finite geometry, thin-layer energy, source leaf/main-stem clearance, sunflower insertion and mixed tulip/eucalyptus collision cases in both rigid vases. Not a guarantee for every possible pose; no measured optical fit."
+}

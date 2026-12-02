@@ -1,0 +1,428 @@
+{
+  "sx": 12,
+  "sy": 18,
+  "naz": 16,
+  "nlat": 10,
+  "width": 208,
+  "height": 380,
+  "bytes": 4110080,
+  "sourceSHA256": "8aefaca2ef3a6a0fc90542131d758b865d9572c099f407d3032000a72b67b18c",
+  "parts": [
+    {
+      "name": "jasmine-flower:0 tier 0 petal 0",
+      "offset": 0,
+      "bytes": 79040,
+      "positionHash": 1931161096,
+      "meanVisibility": 0.6324897782353903,
+      "blockedFraction": 0.34671052631578947
+    },
+    {
+      "name": "jasmine-flower:0 tier 0 petal 1",
+      "offset": 79040,
+      "bytes": 79040,
+      "positionHash": 419203832,
+      "meanVisibility": 0.6092729541203477,
+      "blockedFraction": 0.3697494939271255
+    },
+    {
+      "name": "jasmine-flower:0 tier 0 petal 2",
+      "offset": 158080,
+      "bytes": 79040,
+      "positionHash": 281691009,
+      "meanVisibility": 0.6098328766867344,
+      "blockedFraction": 0.38637398785425103
+    },
+    {
+      "name": "jasmine-flower:0 tier 0 petal 3",
+      "offset": 237120,
+      "bytes": 79040,
+      "positionHash": 3094073237,
+      "meanVisibility": 0.659604482271752,
+      "blockedFraction": 0.32655617408906884
+    },
+    {
+      "name": "jasmine-flower:0 tier 0 petal 4",
+      "offset": 316160,
+      "bytes": 79040,
+      "positionHash": 4074460668,
+      "meanVisibility": 0.6214322217609429,
+      "blockedFraction": 0.36476467611336033
+    },
+    {
+      "name": "jasmine-flower:0 tier 0 petal 5",
+      "offset": 395200,
+      "bytes": 79040,
+      "positionHash": 1860385834,
+      "meanVisibility": 0.6216889031037889,
+      "blockedFraction": 0.3607667004048583
+    },
+    {
+      "name": "jasmine-flower:0 tier 0 petal 6",
+      "offset": 474240,
+      "bytes": 79040,
+      "positionHash": 2012798087,
+      "meanVisibility": 0.6478421417167627,
+      "blockedFraction": 0.336627024291498
+    },
+    {
+      "name": "jasmine-flower:0 tier 0 petal 7",
+      "offset": 553280,
+      "bytes": 79040,
+      "positionHash": 3735268129,
+      "meanVisibility": 0.6041159896476176,
+      "blockedFraction": 0.38199645748987854
+    },
+    {
+      "name": "jasmine-flower:0 tier 1 petal 0",
+      "offset": 632320,
+      "bytes": 79040,
+      "positionHash": 710953303,
+      "meanVisibility": 0.595069579947552,
+      "blockedFraction": 0.39822874493927124
+    },
+    {
+      "name": "jasmine-flower:0 tier 1 petal 1",
+      "offset": 711360,
+      "bytes": 79040,
+      "positionHash": 1979549913,
+      "meanVisibility": 0.5585949021837356,
+      "blockedFraction": 0.4490511133603239
+    },
+    {
+      "name": "jasmine-flower:0 tier 1 petal 2",
+      "offset": 790400,
+      "bytes": 79040,
+      "positionHash": 2161387527,
+      "meanVisibility": 0.5691600201825426,
+      "blockedFraction": 0.44779858299595143
+    },
+    {
+      "name": "jasmine-flower:0 tier 1 petal 3",
+      "offset": 869440,
+      "bytes": 79040,
+      "positionHash": 2050213859,
+      "meanVisibility": 0.5947719803232571,
+      "blockedFraction": 0.40368168016194333
+    },
+    {
+      "name": "jasmine-flower:0 tier 1 petal 4",
+      "offset": 948480,
+      "bytes": 79040,
+      "positionHash": 3109520383,
+      "meanVisibility": 0.5596947171532455,
+      "blockedFraction": 0.4566675101214575
+    },
+    {
+      "name": "jasmine-flower:1 tier 0 petal 0",
+      "offset": 1027520,
+      "bytes": 79040,
+      "positionHash": 1739980118,
+      "meanVisibility": 0.6151744177513581,
+      "blockedFraction": 0.36847165991902836
+    },
+    {
+      "name": "jasmine-flower:1 tier 0 petal 1",
+      "offset": 1106560,
+      "bytes": 79040,
+      "positionHash": 3091940917,
+      "meanVisibility": 0.5719543072555265,
+      "blockedFraction": 0.42130566801619435
+    },
+    {
+      "name": "jasmine-flower:1 tier 0 petal 2",
+      "offset": 1185600,
+      "bytes": 79040,
+      "positionHash": 2647976020,
+      "meanVisibility": 0.6533935465055027,
+      "blockedFraction": 0.34085273279352224
+    },
+    {
+      "name": "jasmine-flower:1 tier 0 petal 3",
+      "offset": 1264640,
+      "bytes": 79040,
+      "positionHash": 2597056372,
+      "meanVisibility": 0.6305002738563517,
+      "blockedFraction": 0.3599822874493927
+    },
+    {
+      "name": "jasmine-flower:1 tier 0 petal 4",
+      "offset": 1343680,
+      "bytes": 79040,
+      "positionHash": 2409601102,
+      "meanVisibility": 0.621823463072999,
+      "blockedFraction": 0.3757591093117409
+    },
+    {
+      "name": "jasmine-flower:1 tier 0 petal 5",
+      "offset": 1422720,
+      "bytes": 79040,
+      "positionHash": 2451393045,
+      "meanVisibility": 0.6373136502806912,
+      "blockedFraction": 0.3507970647773279
+    },
+    {
+      "name": "jasmine-flower:1 tier 0 petal 6",
+      "offset": 1501760,
+      "bytes": 79040,
+      "positionHash": 1798605971,
+      "meanVisibility": 0.5835331404377433,
+      "blockedFraction": 0.3885247975708502
+    },
+    {
+      "name": "jasmine-flower:1 tier 0 petal 7",
+      "offset": 1580800,
+      "bytes": 79040,
+      "positionHash": 651764265,
+      "meanVisibility": 0.6135977100825386,
+      "blockedFraction": 0.3647267206477733
+    },
+    {
+      "name": "jasmine-flower:1 tier 1 petal 0",
+      "offset": 1659840,
+      "bytes": 79040,
+      "positionHash": 229769967,
+      "meanVisibility": 0.5300373038950101,
+      "blockedFraction": 0.46058957489878544
+    },
+    {
+      "name": "jasmine-flower:1 tier 1 petal 1",
+      "offset": 1738880,
+      "bytes": 79040,
+      "positionHash": 616995424,
+      "meanVisibility": 0.5409832832730971,
+      "blockedFraction": 0.45899544534412956
+    },
+    {
+      "name": "jasmine-flower:1 tier 1 petal 2",
+      "offset": 1817920,
+      "bytes": 79040,
+      "positionHash": 2032728517,
+      "meanVisibility": 0.5805895981726933,
+      "blockedFraction": 0.42865637651821864
+    },
+    {
+      "name": "jasmine-flower:1 tier 1 petal 3",
+      "offset": 1896960,
+      "bytes": 79040,
+      "positionHash": 2463292977,
+      "meanVisibility": 0.5415803387602451,
+      "blockedFraction": 0.47320344129554653
+    },
+    {
+      "name": "jasmine-flower:1 tier 1 petal 4",
+      "offset": 1976000,
+      "bytes": 79040,
+      "positionHash": 3982340168,
+      "meanVisibility": 0.5545454923708195,
+      "blockedFraction": 0.4478997975708502
+    },
+    {
+      "name": "jasmine-flower:2 tier 0 petal 0",
+      "offset": 2055040,
+      "bytes": 79040,
+      "positionHash": 389888884,
+      "meanVisibility": 0.6524681561666393,
+      "blockedFraction": 0.34483805668016193
+    },
+    {
+      "name": "jasmine-flower:2 tier 0 petal 1",
+      "offset": 2134080,
+      "bytes": 79040,
+      "positionHash": 3675635403,
+      "meanVisibility": 0.6711176100353947,
+      "blockedFraction": 0.3158147773279352
+    },
+    {
+      "name": "jasmine-flower:2 tier 0 petal 2",
+      "offset": 2213120,
+      "bytes": 79040,
+      "positionHash": 2664526858,
+      "meanVisibility": 0.6471966032745039,
+      "blockedFraction": 0.3250506072874494
+    },
+    {
+      "name": "jasmine-flower:2 tier 0 petal 3",
+      "offset": 2292160,
+      "bytes": 79040,
+      "positionHash": 2488197412,
+      "meanVisibility": 0.615094452747236,
+      "blockedFraction": 0.3760501012145749
+    },
+    {
+      "name": "jasmine-flower:2 tier 0 petal 4",
+      "offset": 2371200,
+      "bytes": 79040,
+      "positionHash": 50110519,
+      "meanVisibility": 0.6753325548279141,
+      "blockedFraction": 0.3055921052631579
+    },
+    {
+      "name": "jasmine-flower:2 tier 0 petal 5",
+      "offset": 2450240,
+      "bytes": 79040,
+      "positionHash": 3895769066,
+      "meanVisibility": 0.6407482717775496,
+      "blockedFraction": 0.3382464574898785
+    },
+    {
+      "name": "jasmine-flower:2 tier 0 petal 6",
+      "offset": 2529280,
+      "bytes": 79040,
+      "positionHash": 2228549312,
+      "meanVisibility": 0.6361113186198567,
+      "blockedFraction": 0.338917004048583
+    },
+    {
+      "name": "jasmine-flower:2 tier 0 petal 7",
+      "offset": 2608320,
+      "bytes": 79040,
+      "positionHash": 2818965676,
+      "meanVisibility": 0.6804137011158261,
+      "blockedFraction": 0.3059337044534413
+    },
+    {
+      "name": "jasmine-flower:2 tier 1 petal 0",
+      "offset": 2687360,
+      "bytes": 79040,
+      "positionHash": 1739501590,
+      "meanVisibility": 0.5807784735887798,
+      "blockedFraction": 0.44735576923076925
+    },
+    {
+      "name": "jasmine-flower:2 tier 1 petal 1",
+      "offset": 2766400,
+      "bytes": 79040,
+      "positionHash": 240268983,
+      "meanVisibility": 0.604671916874722,
+      "blockedFraction": 0.4050101214574899
+    },
+    {
+      "name": "jasmine-flower:2 tier 1 petal 2",
+      "offset": 2845440,
+      "bytes": 79040,
+      "positionHash": 2532752560,
+      "meanVisibility": 0.5793252027405968,
+      "blockedFraction": 0.4338942307692308
+    },
+    {
+      "name": "jasmine-flower:2 tier 1 petal 3",
+      "offset": 2924480,
+      "bytes": 79040,
+      "positionHash": 2176812918,
+      "meanVisibility": 0.580939911116611,
+      "blockedFraction": 0.43209767206477734
+    },
+    {
+      "name": "jasmine-flower:2 tier 1 petal 4",
+      "offset": 3003520,
+      "bytes": 79040,
+      "positionHash": 1088930586,
+      "meanVisibility": 0.6136523572567625,
+      "blockedFraction": 0.3788081983805668
+    },
+    {
+      "name": "jasmine-flower:3 tier 0 petal 0",
+      "offset": 3082560,
+      "bytes": 79040,
+      "positionHash": 2928191109,
+      "meanVisibility": 0.6352112152286193,
+      "blockedFraction": 0.3520242914979757
+    },
+    {
+      "name": "jasmine-flower:3 tier 0 petal 1",
+      "offset": 3161600,
+      "bytes": 79040,
+      "positionHash": 4288048132,
+      "meanVisibility": 0.6767254246327862,
+      "blockedFraction": 0.30408653846153844
+    },
+    {
+      "name": "jasmine-flower:3 tier 0 petal 2",
+      "offset": 3240640,
+      "bytes": 79040,
+      "positionHash": 3006988425,
+      "meanVisibility": 0.6245216492094503,
+      "blockedFraction": 0.36600455465587045
+    },
+    {
+      "name": "jasmine-flower:3 tier 0 petal 3",
+      "offset": 3319680,
+      "bytes": 79040,
+      "positionHash": 2472115114,
+      "meanVisibility": 0.6716268389456183,
+      "blockedFraction": 0.3123608299595142
+    },
+    {
+      "name": "jasmine-flower:3 tier 0 petal 4",
+      "offset": 3398720,
+      "bytes": 79040,
+      "positionHash": 3380969677,
+      "meanVisibility": 0.6649279799427902,
+      "blockedFraction": 0.31627024291497974
+    },
+    {
+      "name": "jasmine-flower:3 tier 0 petal 5",
+      "offset": 3477760,
+      "bytes": 79040,
+      "positionHash": 2664256251,
+      "meanVisibility": 0.591751871319263,
+      "blockedFraction": 0.3965334008097166
+    },
+    {
+      "name": "jasmine-flower:3 tier 0 petal 6",
+      "offset": 3556800,
+      "bytes": 79040,
+      "positionHash": 892453992,
+      "meanVisibility": 0.6396472012126372,
+      "blockedFraction": 0.33898026315789476
+    },
+    {
+      "name": "jasmine-flower:3 tier 0 petal 7",
+      "offset": 3635840,
+      "bytes": 79040,
+      "positionHash": 2921399608,
+      "meanVisibility": 0.6183793186284813,
+      "blockedFraction": 0.3598431174089069
+    },
+    {
+      "name": "jasmine-flower:3 tier 1 petal 0",
+      "offset": 3714880,
+      "bytes": 79040,
+      "positionHash": 1297301538,
+      "meanVisibility": 0.5889464232043927,
+      "blockedFraction": 0.41519483805668017
+    },
+    {
+      "name": "jasmine-flower:3 tier 1 petal 1",
+      "offset": 3793920,
+      "bytes": 79040,
+      "positionHash": 4271696699,
+      "meanVisibility": 0.5974258266656215,
+      "blockedFraction": 0.4004301619433198
+    },
+    {
+      "name": "jasmine-flower:3 tier 1 petal 2",
+      "offset": 3872960,
+      "bytes": 79040,
+      "positionHash": 2612525666,
+      "meanVisibility": 0.5746271708394743,
+      "blockedFraction": 0.45492155870445344
+    },
+    {
+      "name": "jasmine-flower:3 tier 1 petal 3",
+      "offset": 3952000,
+      "bytes": 79040,
+      "positionHash": 3588918216,
+      "meanVisibility": 0.5908641801944805,
+      "blockedFraction": 0.4132970647773279
+    },
+    {
+      "name": "jasmine-flower:3 tier 1 petal 4",
+      "offset": 4031040,
+      "bytes": 79040,
+      "positionHash": 3416978843,
+      "meanVisibility": 0.5691125842147734,
+      "blockedFraction": 0.4412322874493927
+    }
+  ]
+}

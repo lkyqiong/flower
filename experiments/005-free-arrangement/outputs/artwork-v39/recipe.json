@@ -1,0 +1,321 @@
+{
+  "id": "green-dialogue",
+  "title": "疏影 · 花间",
+  "vase": "vase",
+  "revision": 4,
+  "entries": [
+    {
+      "id": 1,
+      "type": "rose",
+      "pose": {
+        "cut": 0.10512592212850118,
+        "branchCuts": {
+          "branch:0": 0.01,
+          "branch:1": 0.01,
+          "branch:2": 0.01
+        },
+        "removed": [],
+        "inserted": true,
+        "depth": 0.015,
+        "anchor": [
+          0.003444150891285808,
+          0.00831491579260158
+        ],
+        "tiltX": 0.5484237602679698,
+        "tiltZ": -0.028981532995311542,
+        "twist": 0.14184702884447048,
+        "vaseFlex": {},
+        "roseFinish": 39
+      },
+      "design": {
+        "lean": [
+          0.12,
+          0.6
+        ],
+        "headHeight": 0.177,
+        "spin": 0.15
+      }
+    },
+    {
+      "id": 2,
+      "type": "rose",
+      "pose": {
+        "cut": 0.07390571183739934,
+        "branchCuts": {
+          "branch:0": 0.01,
+          "branch:1": 0.01,
+          "branch:2": 0.01
+        },
+        "removed": [],
+        "inserted": true,
+        "depth": 0.015,
+        "anchor": [
+          -0.00831491579260158,
+          0.0034441508912858086
+        ],
+        "tiltX": 0.33176184859062796,
+        "tiltZ": 0.10027170390797083,
+        "twist": -0.6831988923625101,
+        "vaseFlex": {},
+        "roseFinish": 39
+      },
+      "design": {
+        "lean": [
+          -0.3,
+          0.2
+        ],
+        "headHeight": 0.216,
+        "spin": -0.7
+      }
+    },
+    {
+      "id": 3,
+      "type": "eucalyptus",
+      "pose": {
+        "variant": "silver",
+        "form": 2,
+        "cut": 0.042485938012599964,
+        "branchCuts": {
+          "branch:0": 0.01,
+          "branch:1": 0.9
+        },
+        "removed": [
+          "sprig:0:0",
+          "sprig:0:1",
+          "sprig:1:0",
+          "sprig:1:1",
+          "sprig:2:0",
+          "sprig:2:1",
+          "sprig:3:0",
+          "sprig:3:1"
+        ],
+        "inserted": true,
+        "depth": 0.015,
+        "anchor": [
+          -0.00831491579260158,
+          -0.003444150891285807
+        ],
+        "tiltX": -0.5445927115609571,
+        "tiltZ": 0.37001010357841596,
+        "twist": 0.795581210880635,
+        "vaseFlex": {}
+      },
+      "design": {
+        "lean": [
+          -0.75,
+          -0.1
+        ],
+        "headHeight": 0.235,
+        "spin": 0.9
+      },
+      "form": 2,
+      "variant": "silver",
+      "role": "foliage"
+    },
+    {
+      "id": 4,
+      "type": "calla",
+      "pose": {
+        "cut": 0.08816002488136289,
+        "branchCuts": {},
+        "removed": [],
+        "inserted": true,
+        "depth": 0.015,
+        "anchor": [
+          0.00344415089128581,
+          -0.008314915792601579
+        ],
+        "tiltX": -0.11854793240748515,
+        "tiltZ": -0.1655563060540376,
+        "twist": 0.7098471100380429,
+        "vaseFlex": {}
+      },
+      "design": {
+        "lean": [
+          0.05,
+          -0.2
+        ],
+        "headHeight": 0.262,
+        "spin": 0.7
+      }
+    },
+    {
+      "id": 5,
+      "type": "tulip",
+      "pose": {
+        "variant": "pink",
+        "cut": 0.07785208123922348,
+        "branchCuts": {},
+        "removed": [
+          "tulip-leaf:0",
+          "tulip-leaf:1",
+          "tulip-leaf:2"
+        ],
+        "inserted": true,
+        "depth": 0.015,
+        "anchor": [
+          0.010111626970967626,
+          -0.01011162697096763
+        ],
+        "tiltX": -0.12680236271877976,
+        "tiltZ": -0.5477397590060411,
+        "twist": -0.36433352349477005,
+        "vaseFlex": {}
+      },
+      "design": {
+        "lean": [
+          0.62,
+          0.1
+        ],
+        "headHeight": 0.228,
+        "spin": -0.4
+      },
+      "variant": "pink"
+    },
+    {
+      "id": 6,
+      "type": "tulip",
+      "pose": {
+        "variant": "ivory",
+        "cut": 0.08743036621809006,
+        "branchCuts": {},
+        "removed": [
+          "tulip-leaf:0",
+          "tulip-leaf:1",
+          "tulip-leaf:2"
+        ],
+        "inserted": true,
+        "depth": 0.015,
+        "anchor": [
+          -2.6268673841710725e-18,
+          -0.014299999999999998
+        ],
+        "tiltX": -0.3831131349617361,
+        "tiltZ": -0.007717420650077755,
+        "twist": -0.49850331902668754,
+        "vaseFlex": {}
+      },
+      "design": {
+        "lean": [
+          0.2,
+          -0.35
+        ],
+        "headHeight": 0.238,
+        "spin": -0.5
+      },
+      "variant": "ivory"
+    },
+    {
+      "id": 7,
+      "type": "jasmine",
+      "pose": {
+        "cut": 0.07817844611406327,
+        "branchCuts": {
+          "branch:0": 0.01,
+          "branch:1": 0.01
+        },
+        "removed": [
+          "jasmine-leaf:0:0",
+          "jasmine-leaf:0:1",
+          "jasmine-leaf:1:0",
+          "jasmine-leaf:1:1",
+          "jasmine-leaf:2:0",
+          "jasmine-leaf:2:1",
+          "jasmine-leaf:3:0",
+          "jasmine-leaf:3:1",
+          "jasmine-leaf:4:0",
+          "jasmine-leaf:4:1"
+        ],
+        "inserted": true,
+        "depth": 0.008,
+        "anchor": [
+          -0.009,
+          1.1021821192326178e-18
+        ],
+        "tiltX": 0.005419124493722759,
+        "tiltZ": -0.6417266211747248,
+        "twist": 0.278198961986197,
+        "vaseFlex": {}
+      },
+      "design": {
+        "lean": [
+          0.72,
+          -0.2
+        ],
+        "headHeight": 0.225,
+        "spin": 0.1
+      }
+    },
+    {
+      "id": 8,
+      "type": "eucalyptus",
+      "pose": {
+        "cut": 0,
+        "branchCuts": {},
+        "removed": [
+          "lateral:0:0:0",
+          "lateral:0:0:1",
+          "lateral:0:1:0",
+          "lateral:0:1:1"
+        ],
+        "inserted": true,
+        "depth": 0.006,
+        "anchor": [
+          0.013,
+          0
+        ],
+        "tiltX": -0.6440488213792485,
+        "tiltZ": -0.447530251903961,
+        "twist": -0.9484348555331142,
+        "vaseFlex": {},
+        "variant": "forest",
+        "form": 0,
+        "cutReserve": 0.002,
+        "cutRadius": 0.0006
+      },
+      "design": {
+        "lean": [
+          1.05,
+          0.05
+        ],
+        "headHeight": 0.18,
+        "spin": -0.7
+      },
+      "form": 0,
+      "variant": "forest",
+      "role": "foliage",
+      "detach": {
+        "parent": 0,
+        "threshold": 0.1
+      }
+    }
+  ],
+  "framing": 1.03,
+  "angles": {
+    "front": [
+      0.24,
+      0.37,
+      1
+    ],
+    "left": [
+      -0.8,
+      0.32,
+      0.7
+    ],
+    "right": [
+      1,
+      0.32,
+      0.6
+    ],
+    "back": [
+      -0.15,
+      0.32,
+      -1
+    ],
+    "top": [
+      0.15,
+      1,
+      0.38
+    ]
+  }
+}

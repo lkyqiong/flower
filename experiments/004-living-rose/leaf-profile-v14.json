@@ -1,0 +1,9 @@
+{
+ "version":14,"tag":14,"referenceTint":[0.93,1,0.88],
+ "frontTint":[0.82,1.14,0.74],
+ "backReflectionTintRatio":[1.4892682926829268,1.0512280701754387,1.56],
+ "frontSpecularIntensity":0.40,"backSpecularScale":0.75,
+ "backRoughnessAdd":0.20,"normalScale":0.78,"roughnessFactor":0.99,
+ "ior":1.46,"transmission":0.15,"variation":0.025,
+ "interpretation":"Front-only calibration against grey-white sky reflection. Back reflection pigment and specular intensity retain V13 targets; fixed illumination and original leaf geometry. Art-directed, not measured."
+}

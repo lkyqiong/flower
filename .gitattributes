@@ -1,0 +1,10 @@
+* text=auto
+*.mjs text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.cmd text eol=crlf
+*.bin -text
+*.png -text
+*.jpg -text
+*.hdr -text
+*.mp4 -text

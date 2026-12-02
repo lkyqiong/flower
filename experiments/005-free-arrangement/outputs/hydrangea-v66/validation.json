@@ -1,0 +1,1064 @@
+{
+  "passed": true,
+  "spec": {
+    "species": "Hydrangea macrophylla — mophead cut-flower study",
+    "florets": 152,
+    "outerFlorets": 84,
+    "innerFlorets": 68,
+    "sepalsPerFloret": 4,
+    "branches": 5,
+    "leaves": 4,
+    "intention": "相聚"
+  },
+  "floretPairs": 347,
+  "floretIntersections": [],
+  "leafPairs": 0,
+  "cases": [
+    {
+      "vase": "vase",
+      "items": [
+        {
+          "id": 1,
+          "type": "hydrangea",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "hydrangea-leaf:0",
+            "hydrangea-leaf:1",
+            "hydrangea-leaf:2",
+            "hydrangea-leaf:3"
+          ],
+          "inserted": true,
+          "depth": 0.06,
+          "anchor": [
+            -0.007,
+            0
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.43000000000000005,
+          "twist": 0,
+          "free": [
+            0.13,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 2,
+          "type": "iris",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "iris-leaf:0",
+            "iris-leaf:1"
+          ],
+          "inserted": true,
+          "depth": 0.01521383077384511,
+          "anchor": [
+            0.005999999999999997,
+            0.0029999999999999983
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.43000000000000066,
+          "twist": 0,
+          "free": [
+            0.21999999999999986,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.05064508565308592,
+          "anchor": [
+            0.002,
+            -0.008999999999999996
+          ],
+          "tiltX": 0.300000000000001,
+          "tiltZ": 0,
+          "twist": 0,
+          "free": [
+            0.31000000000000005,
+            0.1599999999999999,
+            0
+          ],
+          "vaseFlex": {
+            "branch:0": [
+              0.1507497067936371,
+              -0.08330220313620557
+            ]
+          }
+        }
+      ],
+      "actualTrianglePairs": 11,
+      "actualIntersections": 0,
+      "vaseUnchanged": true
+    },
+    {
+      "vase": "cylinder",
+      "items": [
+        {
+          "id": 1,
+          "type": "hydrangea",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "hydrangea-leaf:0",
+            "hydrangea-leaf:1",
+            "hydrangea-leaf:2",
+            "hydrangea-leaf:3"
+          ],
+          "inserted": true,
+          "depth": 0.05678792430496584,
+          "anchor": [
+            -0.006986574111361395,
+            9.348557299422846e-9
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.4102780246734619,
+          "twist": 0,
+          "free": [
+            0.13,
+            0.16000000000000003,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 2,
+          "type": "iris",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "iris-leaf:0",
+            "iris-leaf:1"
+          ],
+          "inserted": true,
+          "depth": 0.016926591937643704,
+          "anchor": [
+            0.0059949268880394,
+            0.0029985463348774066
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.3756107878684998,
+          "twist": 0,
+          "free": [
+            0.22,
+            0.1600000000000001,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.0023999999999999464,
+          "anchor": [
+            0.0018547554143495105,
+            -0.008346399364572796
+          ],
+          "tiltX": 0,
+          "tiltZ": 0,
+          "twist": 0,
+          "free": [
+            0.31,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        }
+      ],
+      "actualTrianglePairs": 12,
+      "actualIntersections": 0,
+      "vaseUnchanged": true
+    }
+  ],
+  "parts": [
+    {
+      "name": "Hydrangea main stem",
+      "triangles": 1704
+    },
+    {
+      "name": "hydrangea-leaf:0 petiole",
+      "triangles": 238
+    },
+    {
+      "name": "hydrangea-leaf:0",
+      "triangles": 1976
+    },
+    {
+      "name": "hydrangea-leaf:0 midrib",
+      "triangles": 348
+    },
+    {
+      "name": "hydrangea-leaf:1 petiole",
+      "triangles": 238
+    },
+    {
+      "name": "hydrangea-leaf:1",
+      "triangles": 1976
+    },
+    {
+      "name": "hydrangea-leaf:1 midrib",
+      "triangles": 348
+    },
+    {
+      "name": "hydrangea-leaf:2 petiole",
+      "triangles": 238
+    },
+    {
+      "name": "hydrangea-leaf:2",
+      "triangles": 1976
+    },
+    {
+      "name": "hydrangea-leaf:2 midrib",
+      "triangles": 348
+    },
+    {
+      "name": "hydrangea-leaf:3 petiole",
+      "triangles": 238
+    },
+    {
+      "name": "hydrangea-leaf:3",
+      "triangles": 1976
+    },
+    {
+      "name": "hydrangea-leaf:3 midrib",
+      "triangles": 348
+    },
+    {
+      "name": "Hydrangea corymb branch 0",
+      "triangles": 1076
+    },
+    {
+      "name": "Hydrangea corymb branch 1",
+      "triangles": 1076
+    },
+    {
+      "name": "Hydrangea corymb branch 2",
+      "triangles": 1076
+    },
+    {
+      "name": "Hydrangea corymb branch 3",
+      "triangles": 1076
+    },
+    {
+      "name": "Hydrangea corymb branch 4",
+      "triangles": 1076
+    },
+    {
+      "name": "hydrangea-flower:0 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:0 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:1 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:1 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:2 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:2 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:3 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:3 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:4 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:4 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:5 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:5 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:6 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:6 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:7 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:7 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:8 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:8 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:9 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:9 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:10 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:10 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:11 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:11 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:12 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:12 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:13 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:13 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:14 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:14 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:15 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:15 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:16 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:16 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:17 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:17 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:18 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:18 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:19 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:19 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:20 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:20 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:21 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:21 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:22 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:22 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:23 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:23 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:24 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:24 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:25 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:25 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:26 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:26 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:27 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:27 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:28 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:28 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:29 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:29 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:30 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:30 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:31 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:31 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:32 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:32 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:33 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:33 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:34 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:34 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:35 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:35 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:36 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:36 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:37 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:37 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:38 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:38 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:39 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:39 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:40 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:40 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:41 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:41 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:42 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:42 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:43 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:43 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:44 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:44 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:45 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:45 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:46 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:46 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:47 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:47 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:48 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:48 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:49 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:49 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:50 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:50 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:51 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:51 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:52 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:52 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:53 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:53 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:54 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:54 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:55 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:55 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:56 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:56 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:57 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:57 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:58 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:58 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:59 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:59 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:60 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:60 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:61 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:61 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:62 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:62 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:63 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:63 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:64 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:64 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:65 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:65 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:66 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:66 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:67 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:67 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:68 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:68 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:69 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:69 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:70 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:70 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:71 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:71 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:72 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:72 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:73 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:73 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:74 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:74 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:75 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:75 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:76 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:76 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:77 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:77 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:78 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:78 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:79 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:79 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:80 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:80 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:81 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:81 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:82 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:82 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-flower:83 pedicel",
+      "triangles": 156
+    },
+    {
+      "name": "hydrangea-flower:83 decorative sepals",
+      "triangles": 2724
+    },
+    {
+      "name": "hydrangea-inner:0 young sepals",
+      "triangles": 13272
+    },
+    {
+      "name": "hydrangea-inner:0 pedicels",
+      "triangles": 1540
+    },
+    {
+      "name": "hydrangea-inner:1 young sepals",
+      "triangles": 13272
+    },
+    {
+      "name": "hydrangea-inner:1 pedicels",
+      "triangles": 1540
+    },
+    {
+      "name": "hydrangea-inner:2 young sepals",
+      "triangles": 13272
+    },
+    {
+      "name": "hydrangea-inner:2 pedicels",
+      "triangles": 1540
+    },
+    {
+      "name": "hydrangea-inner:3 young sepals",
+      "triangles": 12324
+    },
+    {
+      "name": "hydrangea-inner:3 pedicels",
+      "triangles": 1430
+    },
+    {
+      "name": "hydrangea-inner:4 young sepals",
+      "triangles": 12324
+    },
+    {
+      "name": "hydrangea-inner:4 pedicels",
+      "triangles": 1430
+    }
+  ],
+  "preservedStructureParts": [
+    "Hydrangea main stem",
+    "hydrangea-leaf:0 petiole",
+    "hydrangea-leaf:0 midrib",
+    "hydrangea-leaf:1 petiole",
+    "hydrangea-leaf:1 midrib",
+    "hydrangea-leaf:2 petiole",
+    "hydrangea-leaf:2 midrib",
+    "hydrangea-leaf:3 petiole",
+    "hydrangea-leaf:3 midrib"
+  ],
+  "sepalPairs": 912,
+  "sepalIntersections": [],
+  "leafQuality": [
+    {
+      "name": "hydrangea-leaf:0",
+      "minNormal": 0.9999999621850162,
+      "minArea": 2.7492588730568176e-9
+    },
+    {
+      "name": "hydrangea-leaf:1",
+      "minNormal": 0.9999999630894695,
+      "minArea": 2.922220529940052e-9
+    },
+    {
+      "name": "hydrangea-leaf:2",
+      "minNormal": 0.9999999572710428,
+      "minArea": 2.484994754897992e-9
+    },
+    {
+      "name": "hydrangea-leaf:3",
+      "minNormal": 0.9999999599911572,
+      "minArea": 2.383450024441821e-9
+    }
+  ],
+  "triangles": 331196,
+  "scope": "Rest-shape decorative floret pairs, leaf/stem/head separation, and two selected pruned hydrangea/iris/eucalyptus insertions. Internal stem/pedicel attachments join intentionally; not an arbitrary-deformation proof."
+}

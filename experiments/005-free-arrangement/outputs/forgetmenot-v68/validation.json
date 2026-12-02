@@ -1,0 +1,1195 @@
+{
+  "passed": true,
+  "spec": {
+    "species": "Myosotis sylvatica",
+    "flowers": 24,
+    "buds": 12,
+    "branches": 4,
+    "cymes": 4,
+    "leaves": 8,
+    "lobes": 5,
+    "intention": "铭记"
+  },
+  "parts": [
+    {
+      "name": "Forget-me-not hairy main stem",
+      "kind": "stem",
+      "triangles": 3092
+    },
+    {
+      "name": "forgetmenot-leaf:0",
+      "kind": "leaf",
+      "triangles": 2892
+    },
+    {
+      "name": "forgetmenot-leaf:1",
+      "kind": "leaf",
+      "triangles": 2894
+    },
+    {
+      "name": "forgetmenot-leaf:2",
+      "kind": "leaf",
+      "triangles": 2890
+    },
+    {
+      "name": "forgetmenot-leaf:3",
+      "kind": "leaf",
+      "triangles": 2890
+    },
+    {
+      "name": "forgetmenot-leaf:4",
+      "kind": "leaf",
+      "triangles": 2888
+    },
+    {
+      "name": "Forget-me-not cyme 0",
+      "kind": "rachis",
+      "triangles": 2836
+    },
+    {
+      "name": "forgetmenot-leaf:5",
+      "kind": "leaf",
+      "triangles": 2886
+    },
+    {
+      "name": "forgetmenot-flower:0 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:0 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:0 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:0 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1758
+    },
+    {
+      "name": "forgetmenot-flower:1 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:1 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:1 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:1 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1758
+    },
+    {
+      "name": "forgetmenot-flower:2 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:2 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:2 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:2 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1758
+    },
+    {
+      "name": "forgetmenot-flower:3 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:3 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:3 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:3 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1758
+    },
+    {
+      "name": "forgetmenot-flower:4 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:4 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:4 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:4 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1758
+    },
+    {
+      "name": "forgetmenot-flower:5 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:5 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:5 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:5 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1756
+    },
+    {
+      "name": "forgetmenot-bud:6 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:6",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:6 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1756
+    },
+    {
+      "name": "forgetmenot-bud:7 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:7",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:7 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1756
+    },
+    {
+      "name": "forgetmenot-bud:8 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:8",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:8 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1756
+    },
+    {
+      "name": "Forget-me-not cyme 1",
+      "kind": "rachis",
+      "triangles": 2836
+    },
+    {
+      "name": "forgetmenot-leaf:6",
+      "kind": "leaf",
+      "triangles": 2886
+    },
+    {
+      "name": "forgetmenot-flower:9 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:9 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:9 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:9 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1758
+    },
+    {
+      "name": "forgetmenot-flower:10 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:10 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:10 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:10 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1758
+    },
+    {
+      "name": "forgetmenot-flower:11 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:11 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:11 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:11 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1758
+    },
+    {
+      "name": "forgetmenot-flower:12 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:12 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:12 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:12 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-flower:13 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:13 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:13 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:13 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-flower:14 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:14 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:14 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:14 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-bud:15 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:15",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:15 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-bud:16 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:16",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:16 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-bud:17 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:17",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:17 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "Forget-me-not cyme 2",
+      "kind": "rachis",
+      "triangles": 2836
+    },
+    {
+      "name": "forgetmenot-leaf:7",
+      "kind": "leaf",
+      "triangles": 2888
+    },
+    {
+      "name": "forgetmenot-flower:18 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:18 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:18 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:18 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-flower:19 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:19 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:19 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:19 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-flower:20 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:20 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:20 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:20 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-flower:21 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:21 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:21 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:21 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "forgetmenot-flower:22 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:22 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:22 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:22 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "forgetmenot-flower:23 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:23 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:23 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:23 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "forgetmenot-bud:24 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:24",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:24 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "forgetmenot-bud:25 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:25",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:25 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "forgetmenot-bud:26 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:26",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:26 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "Forget-me-not cyme 3",
+      "kind": "rachis",
+      "triangles": 2836
+    },
+    {
+      "name": "forgetmenot-flower:27 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:27 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:27 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:27 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "forgetmenot-flower:28 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:28 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:28 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:28 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "forgetmenot-flower:29 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:29 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:29 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:29 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "forgetmenot-flower:30 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:30 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:30 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:30 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1762
+    },
+    {
+      "name": "forgetmenot-flower:31 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:31 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:31 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:31 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-flower:32 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-flower:32 fused five-lobed corolla",
+      "kind": "petal",
+      "triangles": 6120
+    },
+    {
+      "name": "forgetmenot-flower:32 five faucal scales",
+      "kind": "floret",
+      "triangles": 2668
+    },
+    {
+      "name": "forgetmenot-flower:32 five-lobed calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-bud:33 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:33",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:33 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-bud:34 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:34",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:34 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    },
+    {
+      "name": "forgetmenot-bud:35 pedicel",
+      "kind": "rachis",
+      "triangles": 460
+    },
+    {
+      "name": "forgetmenot-bud:35",
+      "kind": "bud",
+      "triangles": 1472
+    },
+    {
+      "name": "forgetmenot-bud:35 hairy calyx",
+      "kind": "calyx",
+      "triangles": 1760
+    }
+  ],
+  "cases": [
+    {
+      "vase": "vase",
+      "items": [
+        {
+          "id": 1,
+          "type": "forgetmenot",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "forgetmenot-leaf:0",
+            "forgetmenot-leaf:1",
+            "forgetmenot-leaf:2",
+            "forgetmenot-leaf:3",
+            "forgetmenot-leaf:4",
+            "forgetmenot-leaf:5",
+            "forgetmenot-leaf:6",
+            "forgetmenot-leaf:7"
+          ],
+          "inserted": true,
+          "depth": 0.06,
+          "anchor": [
+            -0.007,
+            0
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.43000000000000005,
+          "twist": 0,
+          "free": [
+            0.13,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 2,
+          "type": "iris",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "iris-leaf:0",
+            "iris-leaf:1"
+          ],
+          "inserted": true,
+          "depth": 0.053,
+          "anchor": [
+            0.006,
+            0.003
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.43000000000000005,
+          "twist": 0,
+          "free": [
+            0.22,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.05705696830305623,
+          "anchor": [
+            0.0019999999999999987,
+            -0.009000000000000001
+          ],
+          "tiltX": 0.300000000000001,
+          "tiltZ": 0,
+          "twist": 0,
+          "free": [
+            0.31000000000000016,
+            0.1600000000000001,
+            0
+          ],
+          "vaseFlex": {
+            "branch:0": [
+              0.613320092545156,
+              -0.1283443101492035
+            ]
+          }
+        }
+      ],
+      "actualTrianglePairs": 24,
+      "actualIntersections": 0,
+      "vaseUnchanged": true
+    },
+    {
+      "vase": "cylinder",
+      "items": [
+        {
+          "id": 1,
+          "type": "forgetmenot",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "forgetmenot-leaf:0",
+            "forgetmenot-leaf:1",
+            "forgetmenot-leaf:2",
+            "forgetmenot-leaf:3",
+            "forgetmenot-leaf:4",
+            "forgetmenot-leaf:5",
+            "forgetmenot-leaf:6",
+            "forgetmenot-leaf:7"
+          ],
+          "inserted": true,
+          "depth": 0.06,
+          "anchor": [
+            -0.007,
+            0
+          ],
+          "tiltX": 0,
+          "tiltZ": 0.408898720741272,
+          "twist": 0,
+          "free": [
+            0.13,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 2,
+          "type": "iris",
+          "cut": 0,
+          "branchCuts": {},
+          "removed": [
+            "iris-leaf:0",
+            "iris-leaf:1"
+          ],
+          "inserted": true,
+          "depth": 0.052613408126801764,
+          "anchor": [
+            0.005982409120033601,
+            0.0029950618407375315
+          ],
+          "tiltX": 0,
+          "tiltZ": -0.3756107878684998,
+          "twist": 0,
+          "free": [
+            0.22000000000000003,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        },
+        {
+          "id": 3,
+          "type": "eucalyptus",
+          "variant": "silver",
+          "form": 0,
+          "cut": 0,
+          "branchCuts": {
+            "sprig:0:0": 0.01,
+            "sprig:0:1": 0.01,
+            "sprig:1:0": 0.01,
+            "sprig:1:1": 0.01,
+            "sprig:2:0": 0.01,
+            "sprig:2:1": 0.01,
+            "sprig:3:0": 0.01,
+            "sprig:3:1": 0.01,
+            "sprig:4:0": 0.01,
+            "sprig:4:1": 0.01,
+            "lateral:0:0:0": 0.01,
+            "lateral:0:0:1": 0.01,
+            "lateral:0:1:0": 0.01,
+            "lateral:0:1:1": 0.01,
+            "lateral:0:2:0": 0.01,
+            "lateral:0:2:1": 0.01,
+            "lateral:0:3:0": 0.01,
+            "lateral:0:3:1": 0.01,
+            "lateral:1:0:0": 0.01,
+            "lateral:1:0:1": 0.01,
+            "lateral:1:1:0": 0.01,
+            "lateral:1:1:1": 0.01,
+            "lateral:1:2:0": 0.01,
+            "lateral:1:2:1": 0.01
+          },
+          "removed": [],
+          "inserted": true,
+          "depth": 0.0023999999999999464,
+          "anchor": [
+            0.0018547554143495105,
+            -0.008346399364572796
+          ],
+          "tiltX": 0,
+          "tiltZ": 0,
+          "twist": 0,
+          "free": [
+            0.31,
+            0.16,
+            0
+          ],
+          "vaseFlex": {}
+        }
+      ],
+      "actualTrianglePairs": 22,
+      "actualIntersections": 0,
+      "vaseUnchanged": true
+    }
+  ],
+  "organPairs": 2,
+  "intersections": [],
+  "junctions": [
+    {
+      "key": "forgetmenot-flower:0",
+      "axialOverlapMetres": 0.00010760695751687423,
+      "calyxRootRadius": 0.0001253545212877204,
+      "pedicelTipRadius": 0.00017543879114582342
+    },
+    {
+      "key": "forgetmenot-flower:1",
+      "axialOverlapMetres": 0.00011265556881170267,
+      "calyxRootRadius": 0.0001253583007568999,
+      "pedicelTipRadius": 0.00018004956612221152
+    },
+    {
+      "key": "forgetmenot-flower:2",
+      "axialOverlapMetres": 0.0001083814306454493,
+      "calyxRootRadius": 0.00012536121243998118,
+      "pedicelTipRadius": 0.00017730057843243907
+    },
+    {
+      "key": "forgetmenot-flower:3",
+      "axialOverlapMetres": 0.00009308373984999052,
+      "calyxRootRadius": 0.00012535878156032712,
+      "pedicelTipRadius": 0.00018167633160421867
+    },
+    {
+      "key": "forgetmenot-flower:4",
+      "axialOverlapMetres": 0.00011264555507820886,
+      "calyxRootRadius": 0.00012535721625297425,
+      "pedicelTipRadius": 0.00018109069897888767
+    },
+    {
+      "key": "forgetmenot-flower:5",
+      "axialOverlapMetres": 0.00009449243944967397,
+      "calyxRootRadius": 0.00012535594751321037,
+      "pedicelTipRadius": 0.00018140930381530223
+    },
+    {
+      "key": "forgetmenot-bud:6",
+      "axialOverlapMetres": 0.0000100360814977227,
+      "calyxRootRadius": 0.00012421730194548842,
+      "pedicelTipRadius": 0.000148550635150629
+    },
+    {
+      "key": "forgetmenot-bud:7",
+      "axialOverlapMetres": 0.000013003817321164308,
+      "calyxRootRadius": 0.00012439234246956038,
+      "pedicelTipRadius": 0.00014837869500770133
+    },
+    {
+      "key": "forgetmenot-bud:8",
+      "axialOverlapMetres": 0.000009808789942025268,
+      "calyxRootRadius": 0.00012476505523836666,
+      "pedicelTipRadius": 0.00015003243468288574
+    },
+    {
+      "key": "forgetmenot-flower:9",
+      "axialOverlapMetres": 0.00010808239395372018,
+      "calyxRootRadius": 0.0001253582453493885,
+      "pedicelTipRadius": 0.0001804237544704427
+    },
+    {
+      "key": "forgetmenot-flower:10",
+      "axialOverlapMetres": 0.00010803751285360645,
+      "calyxRootRadius": 0.00012535652908322506,
+      "pedicelTipRadius": 0.00018310898149878873
+    },
+    {
+      "key": "forgetmenot-flower:11",
+      "axialOverlapMetres": 0.00010670396587170714,
+      "calyxRootRadius": 0.00012535277089538032,
+      "pedicelTipRadius": 0.00018125961261257148
+    },
+    {
+      "key": "forgetmenot-flower:12",
+      "axialOverlapMetres": 0.00010710487893141949,
+      "calyxRootRadius": 0.0001253464336240881,
+      "pedicelTipRadius": 0.00017973471350101
+    },
+    {
+      "key": "forgetmenot-flower:13",
+      "axialOverlapMetres": 0.0001085591147234277,
+      "calyxRootRadius": 0.00012536400661925586,
+      "pedicelTipRadius": 0.00018056300492833745
+    },
+    {
+      "key": "forgetmenot-flower:14",
+      "axialOverlapMetres": 0.00010624560738136216,
+      "calyxRootRadius": 0.00012535843300876822,
+      "pedicelTipRadius": 0.00018302177963149828
+    },
+    {
+      "key": "forgetmenot-bud:15",
+      "axialOverlapMetres": 0.000009943297125158325,
+      "calyxRootRadius": 0.00012421178679392528,
+      "pedicelTipRadius": 0.0001484076448530624
+    },
+    {
+      "key": "forgetmenot-bud:16",
+      "axialOverlapMetres": 0.000009321237764621039,
+      "calyxRootRadius": 0.00012438933323281775,
+      "pedicelTipRadius": 0.00014979689598685594
+    },
+    {
+      "key": "forgetmenot-bud:17",
+      "axialOverlapMetres": 0.00001169013234626471,
+      "calyxRootRadius": 0.0001247653136112319,
+      "pedicelTipRadius": 0.00014704382034319086
+    },
+    {
+      "key": "forgetmenot-flower:18",
+      "axialOverlapMetres": 0.00010448970139201994,
+      "calyxRootRadius": 0.00012534479940262312,
+      "pedicelTipRadius": 0.0001806933828749977
+    },
+    {
+      "key": "forgetmenot-flower:19",
+      "axialOverlapMetres": 0.00010909663899420396,
+      "calyxRootRadius": 0.00012536813406916684,
+      "pedicelTipRadius": 0.00017972191002966307
+    },
+    {
+      "key": "forgetmenot-flower:20",
+      "axialOverlapMetres": 0.00010536087823416381,
+      "calyxRootRadius": 0.00012535983206364936,
+      "pedicelTipRadius": 0.00017916204509950195
+    },
+    {
+      "key": "forgetmenot-flower:21",
+      "axialOverlapMetres": 0.00010520480304826561,
+      "calyxRootRadius": 0.00012535780253701025,
+      "pedicelTipRadius": 0.00018209087468635377
+    },
+    {
+      "key": "forgetmenot-flower:22",
+      "axialOverlapMetres": 0.00010537622302612996,
+      "calyxRootRadius": 0.00012535554227757274,
+      "pedicelTipRadius": 0.00018079445958311526
+    },
+    {
+      "key": "forgetmenot-flower:23",
+      "axialOverlapMetres": 0.00010935622910664903,
+      "calyxRootRadius": 0.00012536231957234746,
+      "pedicelTipRadius": 0.00017937868208392163
+    },
+    {
+      "key": "forgetmenot-bud:24",
+      "axialOverlapMetres": 0.000012449007095751408,
+      "calyxRootRadius": 0.00012422081563935223,
+      "pedicelTipRadius": 0.00014973685106196497
+    },
+    {
+      "key": "forgetmenot-bud:25",
+      "axialOverlapMetres": 0.000012892325391100535,
+      "calyxRootRadius": 0.00012439832801932555,
+      "pedicelTipRadius": 0.0001480001569239646
+    },
+    {
+      "key": "forgetmenot-bud:26",
+      "axialOverlapMetres": 0.000010500534765162597,
+      "calyxRootRadius": 0.00012476096541177756,
+      "pedicelTipRadius": 0.00015065492979809825
+    },
+    {
+      "key": "forgetmenot-flower:27",
+      "axialOverlapMetres": 0.00011437636829869356,
+      "calyxRootRadius": 0.00012535537722986308,
+      "pedicelTipRadius": 0.00017908902082910497
+    },
+    {
+      "key": "forgetmenot-flower:28",
+      "axialOverlapMetres": 0.00011603271295240069,
+      "calyxRootRadius": 0.0001253572064904726,
+      "pedicelTipRadius": 0.0001774655816850472
+    },
+    {
+      "key": "forgetmenot-flower:29",
+      "axialOverlapMetres": 0.00011575026023452944,
+      "calyxRootRadius": 0.0001253576512962706,
+      "pedicelTipRadius": 0.0001754239594204677
+    },
+    {
+      "key": "forgetmenot-flower:30",
+      "axialOverlapMetres": 0.00011544777204127367,
+      "calyxRootRadius": 0.000125352872230504,
+      "pedicelTipRadius": 0.00017815403707194136
+    },
+    {
+      "key": "forgetmenot-flower:31",
+      "axialOverlapMetres": 0.00011518928060128855,
+      "calyxRootRadius": 0.00012535625804045193,
+      "pedicelTipRadius": 0.00017867900811314064
+    },
+    {
+      "key": "forgetmenot-flower:32",
+      "axialOverlapMetres": 0.0001161613141823958,
+      "calyxRootRadius": 0.00012535717404023458,
+      "pedicelTipRadius": 0.00017755833730639776
+    },
+    {
+      "key": "forgetmenot-bud:33",
+      "axialOverlapMetres": 0.000012940902078485713,
+      "calyxRootRadius": 0.00012421234637584514,
+      "pedicelTipRadius": 0.00014775416661919126
+    },
+    {
+      "key": "forgetmenot-bud:34",
+      "axialOverlapMetres": 0.000012602791165091334,
+      "calyxRootRadius": 0.00012439286914960783,
+      "pedicelTipRadius": 0.00015018198979589346
+    },
+    {
+      "key": "forgetmenot-bud:35",
+      "axialOverlapMetres": 0.000010728591714982608,
+      "calyxRootRadius": 0.00012476923404427018,
+      "pedicelTipRadius": 0.00014883252379595127
+    }
+  ],
+  "triangles": 346034,
+  "scope": "Native rest-shape exposed flower/leaf/bud pairs, leaf/stem separation beyond basal insertion, and two selected pruned forget-me-not/iris/eucalyptus arrangements. Root/calyx/throat joins are intentional. Finite cases, not proof for every deformation."
+}

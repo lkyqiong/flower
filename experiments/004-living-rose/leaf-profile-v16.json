@@ -1,0 +1,10 @@
+{
+ "version":16,"tag":16,"referenceTint":[0.93,1,0.88],
+ "frontTint":[0.82,1.14,0.74],
+ "backReflectionTintRatio":[1.4892682926829268,1.0512280701754387,1.56],
+ "frontSpecularIntensity":0.28,"backSpecularScale":1.0714285714285714,
+ "backRoughnessScale":1.125,"backRoughnessAdd":0.20,
+ "normalScale":0.78,"roughnessFactor":0.88,"ior":1.46,
+ "transmission":0.15,"variation":0.025,
+ "interpretation":"Reduce broad sky reflection on dry upper leaves; narrower existing roughness distribution. Body pigment, underside reflection target and underside roughness retain V14 values. Art-directed, not measured."
+}

@@ -1,0 +1,16 @@
+{
+  "version": 13,
+  "tag": 13,
+  "referenceTint": [0.93, 1.0, 0.88],
+  "frontTint": [0.86, 1.07, 0.78],
+  "backReflectionTintRatio": [1.42, 1.12, 1.48],
+  "frontSpecularIntensity": 0.60,
+  "backSpecularScale": 0.50,
+  "backRoughnessAdd": 0.20,
+  "normalScale": 0.78,
+  "roughnessFactor": 0.99,
+  "ior": 1.46,
+  "transmission": 0.15,
+  "variation": 0.025,
+  "interpretation": "Art-directed mature rose foliage; not measured optical properties. Upper surface keeps a moderate localized cuticle reflection; lower surface has paler diffuse reflection and a rougher, weaker cuticle. Thin transmission keeps the same front-body pigment in both directions; this does not claim a measured layered-volume leaf model."
+}
